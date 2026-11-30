@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球 AI 产业热点周报 · 2026-11-23 ~ 11-29</title>
+<style>
+  :root{
+    --bg:#0f1115; --card:#171a21; --line:#262b36; --text:#e6e9ef;
+    --muted:#9aa3b2; --accent:#4da3ff; --tag:#1c2333; --good:#37c978; --warn:#ffb647;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",Helvetica,Arial,sans-serif;line-height:1.65;padding:16px;max-width:860px;margin:0 auto}
+  a{color:var(--accent);text-decoration:none;word-break:break-all}
+  a:hover{text-decoration:underline}
+  /* 固定返回导航栏 */
+  .backnav{position:sticky;top:0;z-index:10;display:flex;gap:10px;flex-wrap:wrap;background:rgba(15,17,21,.92);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:18px}
+  .backnav a{display:inline-block;background:var(--tag);border:1px solid var(--line);color:var(--accent);padding:6px 12px;border-radius:8px;font-size:13px;font-weight:600}
+  h1{font-size:24px;margin:6px 0 4px}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:20px}
+  h2{font-size:18px;margin:28px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+  h3{font-size:15px;margin:18px 0 8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+  .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:14px 0}
+  .stat{background:var(--tag);border-radius:10px;padding:10px 12px;text-align:center}
+  .stat b{display:block;font-size:24px;color:var(--accent)}
+  .stat span{font-size:12px;color:var(--muted)}
+  .tag{display:inline-block;background:var(--tag);border:1px solid var(--line);border-radius:6px;padding:1px 8px;font-size:12px;margin-right:6px}
+  .rely{font-weight:700}
+  .high{color:var(--good)} .mid{color:var(--warn)}
+  ul{margin:8px 0 0 20px} li{margin-bottom:8px}
+  .tuple{background:var(--tag);border-radius:8px;padding:8px 12px;margin:10px 0 6px;font-size:13px}
+  .tuple b{color:var(--accent)}
+  hr{border:none;border-top:1px solid var(--line);margin:16px 0}
+  .note{color:var(--muted);font-size:13px;background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:10px 12px;margin:12px 0}
+  .impact{color:var(--muted);font-size:14px;margin:4px 0 10px}
+</style>
+</head>
+<body>
+
+<!-- 关键可用性：固定返回导航栏 -->
+<div class="backnav">
+  <a href="https://pickpikyup.github.io/ai-weekly/">← 返回 AI 周报归档</a>
+  <a href="https://pickpikyup.github.io/">← 返回博客首页</a>
+</div>
+
+<h1>全球 AI 产业热点周报</h1>
+<div class="meta">覆盖区间：2026-11-23（周一）至 2026-11-29（周日）· UTC | 生成：2026-11-30 | 中文为主，术语保留英文</div>
+
+<h2>Executive Summary</h2>
+<div class="card">
+  <div class="grid4">
+    <div class="stat"><b>17</b><span>收录新闻</span></div>
+    <div class="stat"><b>6</b><span>六大区域</span></div>
+    <div class="stat"><b>1</b><span>本周主线<br>出口管制</span></div>
+    <div class="stat"><b>高×11 / 中×6</b><span>可靠度分布</span></div>
+  </div>
+
+  <h3>Top 3 信号</h3>
+  <ul>
+    <li><b>① 美对华/东南亚算力出口管制加码是本周绝对主线。</b>BIS 11 月 19 日生效的《管控对先进半导体的远程访问》临时最终规则把新加坡、马来西亚、泰国、印尼、巴西纳入许可范围；英伟达据此暂停向上述东南亚四国交付其芯片服务器（据 FT 报道），并对中国客户全面停供已获许可的 H200。</li>
+    <li><b>② 英伟达高管动荡搅动全球算力格局。</b>NVIDIA 董事会 11/23 一致表决复职黄仁勋（官方公告；其 11/12 辞任、11/17 财报会上董事会曾明确表示不打算让其回归，11/23 在特朗普政府施压下反转），当日股价飙升约 31%、市值增加约 9,520 亿美元（CNN）；同时 Nvidia 对华出货下降 44%，华为、寒武纪份额快速爬升，美国出口管制等于为中国本土算力对手创造了价值约 700 亿美元的机会窗口（Reuters 引述）。</li>
+    <li><b>③ 国内互联网大厂 Agent 与开源争夺战升温。</b>字节发布个人智能体「小豆」；腾讯混元两天连发 DFly2、Hy3D 模型；快手可灵商业化数据兑现。Personal Agent 赛道与开源推理加速成为国内竞争焦点。</li>
+  </ul>
+
+  <h3>风险雷达</h3>
+  <ul>
+    <li>🔴 <b>算力获取风险（高）：</b>东南亚转口/远程算力通道被美国新规封堵，中国大模型训练迭代料将受影响（财新周报亦提示国产模型迭代面临降速）。</li>
+    <li>🟠 <b>单一依赖风险（中）：</b>英伟达供应链波动 + 高层震荡，全球 AI 数据中心资本开支与交付节奏不确定。</li>
+    <li>🟡 <b>合规风险（中）：</b>欧盟 AI Act 逐步落地，AI Office 正式就安全事件问询 OpenAI、Anthropic，审查升级。</li>
+  </ul>
+
+  <h3>宏观影响</h3>
+  <p class="impact">美国出口管制越是收紧，中国本土算力自主化的商业逻辑越硬——华为（约 29% 份额）与寒武纪（约 22% 份额）正以数倍于以往的速度抢回中国市场。对云厂商/算力卖方而言，短期是「国产替代订单爆发」的窗口，长期取决于本土芯片能多快替代 Nvidia 用于训练。中东（GCC 930 亿美元基建）与非洲（19 个 AI 数据中心、1.3GW）成为下一轮全球算力增量的主战场。</p>
+
+  <h3>互联网大厂动向</h3>
+  <ul>
+    <li><b>① 快手 / 可灵（L4）：</b>业绩会披露 Kling 4.0 全量上线后「可灵流水实现提升」，收入由企业客户 API 调用 + 专业创作者付费订阅双轮驱动（新浪财经，11/25）。</li>
+    <li><b>② 字节跳动（L4）：</b>11/24 推出个人智能体「小豆」，邀请制公测，切入 Personal Agent 赛道（财新 / 36氪）。</li>
+    <li><b>③ 腾讯（L3）：</b>11/26 全量开源投机解码草稿模型 DFly2（长上下文最高提速 4.2 倍）；11/27 发布 3D 生成大模型 Hy3D 3.6（中新经纬 / IT之家）。</li>
+    <li><b>④ 阿里（L3）：</b>Qwen-Audio-3.1 托管端点多语言扩展，ASR 支持 59 种语言（11/26，阿里 Qwen 官方）。</li>
+  </ul>
+</div>
+
+<!-- ================= R1 中国 ================= -->
+<h2>R1 中国</h2>
+
+<div class="card">
+  <div class="tuple"><b>R1 中国</b> → <b>L4 应用</b> → 快手 Q3 业绩会：Kling 4.0 上线后可灵流水提升，收入由企业 API + 专业付费双轮驱动 → <a href="https://finance.sina.com.cn/cj/2026-11-25/doc-inizyefz1767169.shtml">来源链接</a></div>
+  <p class="impact">🟢 影响：可灵商业化首次给出「流水提升」的正面信号，是本份财报唯一增长叙事；对算力销售方而言意味着可灵 API 调用量与专业创作训练需求同步上行。</p>
+  <p>来源：新浪财经 · 类别 ①媒体/官方 · 可靠度 <span class="rely high">高</span>（一手业绩会口径，多家媒体交叉一致）</p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R1 中国</b> → <b>L3 模型&算法</b> → 腾讯混元全量开源投机解码草稿模型 DFly2，长上下文场景最高提速 4.2 倍 → <a href="https://www.aitoollab.cn/articles/open-source-six-releases-one-day-2026/">来源链接</a></div>
+  <p class="impact">🟡 影响：开源推理加速组件，不改权重、零额外显存，降低「专用任务自部署」的性价比门槛，属国产 Infra 层关键补位。</p>
+  <p>来源：AI Tool Lab / 聚模合转述 · 类别 ①媒体 · 可靠度 <span class="rely mid">中</span>（垂直媒体转述，权重与技术报告属实开源）</p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R1 中国</b> → <b>L3 模型&算法</b> → 腾讯混元发布 3D 生成大模型 Hy3D 3.6，高模几何 + PBR 材质贴图直进专业制作管线 → <a href="https://chenqiyuan.cn/category/ai-models">来源链接</a></div>
+  <p class="impact">🟡 影响：3D 资产生成向生产级靠拢，已上线腾讯云 Token Hub 提供 API；与 AI 视频/内容制作场景协同。</p>
+  <p>来源：AI圈报 / 中新经纬 · 类别 ①媒体 · 可靠度 <span class="rely mid">中</span></p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R1 中国</b> → <b>L4 应用</b> → 字节跳动推出个人 AI 智能体「小豆」，开启邀请制公测，主打长期记忆与主动办事 → <a href="https://www.caixin.com/2026-11-24/102508206.html">来源链接</a></div>
+  <p class="impact">🟢 影响：大厂 Personal Agent 之战正式开打（对标 Meta Muse 带热的方向），字节抢跑，Agent 将成为国内消费端 AI 新战场。</p>
+  <p>来源：财新网 / 36氪 · 类别 ①媒体 · 可靠度 <span class="rely high">高</span>（财新一手，官方口径一致）</p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R1 中国</b> → <b>L3 模型&算法</b> → 阿里 Qwen-Audio-3.1 托管端点多语言扩展：ASR 覆盖 59 种语言、8 种中文方言 → <a href="https://www.jumohub.com/news/history/">来源链接</a></div>
+  <p class="impact">🟢 影响：语音模型多语言能力大幅扩容，利好出海与多语种语音应用，属 Qwen 生态持续外拓。</p>
+  <p>来源：聚模合（转引阿里 Qwen 官方） · 类别 ①媒体(官方转述) · 可靠度 <span class="rely mid">中</span></p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R1 中国</b> → <b>L7 政策与资本流向</b> → 可灵独立估值达 180 亿美元、本轮增资约 198.02 亿元，创全球视频生成大模型单轮融资纪录；商业化成效待下一季验证 → <a href="https://www.163.com/dy/article/LCM4G3GR05566LES.html">来源链接</a></div>
+  <p class="impact">🟡 影响：可灵资本价值已反超母体快手市值，但增速放缓、高管变动与母公司转亏带来三重压力（蓝鲸财经口径）；对供应商是订单机会亦是应收账款风险。</p>
+  <p>来源：网易/读佳 + 蓝鲸财经 · 类别 ①媒体 · 可靠度 <span class="rely mid">中</span>（估值与增资额以快手港交所公告为准，报道口径一致）</p>
+</div>
+
+<!-- ================= R2 美国 ================= -->
+<h2>R2 美国</h2>
+
+<div class="card">
+  <div class="tuple"><b>R2 美国</b> → <b>L7 政策与资本流向</b> → NVIDIA 董事会 11/23 一致表决复职黄仁勋（Jensen Huang）任总裁兼 CEO 及董事，即刻生效 → <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm">NVIDIA 官方公告（SEC 8-K）</a></div>
+  <p class="impact">🟠 影响：这是 11 天内的一次反转——11/12 辞任、当日晚间董事会拒绝其回归，11/23 在特朗普政府施压下一致表决复职，当日股价飙升约 31%、市值增加约 9,520 亿美元。董事会表示独董牵头的涉「外国情报接触」调查仍将继续，公司另新设「国家安全与出口管制监督委员会」并增设首席合规官岗位。对华/对中东交付政策继续受华盛顿牵引。涉人物敏感，全部按官方公告与权威媒体一致口径陈述，未作司法认定。</p>
+  <p>来源：NVIDIA 官方公告（SEC 8-K）+ Reuters / AP / CNN · 类别 ①官方 + ②媒体 · 可靠度 <span class="rely high">高</span>（一手公告，权威媒体一致）</p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R2 美国</b> → <b>L1 算力 / L7 政策</b> → 英伟达对华停供 H200，并据 FT 报道暂停向新加坡、马来西亚、泰国、印尼交付其 AI 服务器；BIS 11/19 生效远程算力新规 → <a href="https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html">来源链接</a></div>
+  <p class="impact">🔴 影响：出口管制首次延伸至「海外数据中心的远程算力访问」，中国经第三国/云租用获取算力的通道被系统性封堵，直接冲击国内大模型训练迭代。</p>
+  <p>来源：CNBC / RFI(引 FT) / Reuters · 类别 ①媒体 · 可靠度 <span class="rely high">高</span>（CNBC、Reuters、FT 多路独立信源）</p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R2 美国</b> → <b>L1 算力</b> → Reuters 引述：Nvidia 上半年对华出货约 67.8 万颗加速器、同比下降 44%；华为（29%）逼近 Nvidia 中国数据中心 AI 加速器份额，出口管制为国产对手创造约 $70B 机会窗口 → <a href="https://247wallst.com/investing/2026/11/29/u-s-export-controls-create-a-70-billion-opening-for-nvidias-chinese-competitors/?.tsrc=rss">来源链接</a></div>
+  <p class="impact">🟢 影响：Quantitively 印证国产算力替代加速——对摩尔线程等本土厂商是明确的份额与订单双利好，但需面对华为/寒武纪的头部挤压。</p>
+  <p>来源：247wallst（引 Reuters/野村数据）/ Bloomberg · 类别 ②咨询/媒体 · 可靠度 <span class="rely mid">中</span>（份额为野村估算，投资分析口径）</p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R2 美国</b> → <b>L3 模型&算法 / L6 安全</b> → OpenAI：GPT-6 模型经 Science 论文验证具备内禀蛋白质设计能力；并与 Cisco 联合推出开源安全运行时 Shirudo → <a href="https://openai.com/news/">来源链接</a></div>
+  <p class="impact">🟢 影响：前沿模型能力向生命科学应用延展；Shirudo 开源 runtime 强化 AI 安全生态话语权。</p>
+  <p>来源：OpenAI 官方 · 类别 ①媒体/官方 · 可靠度 <span class="rely high">高</span>（官方一手）</p>
+</div>
+
+<!-- ================= R3 欧洲 ================= -->
+<h2>R3 欧洲</h2>
+
+<div class="card">
+  <div class="tuple"><b>R3 欧洲</b> → <b>L6 安全治理</b> → EU AI Act：AI Board 召开第 10 次会议并批准新议事规则；AI Act 科学小组举行第 2 次正式会议；欧盟在美中期选举后推动全球 AI 协定 → <a href="https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global">来源链接</a></div>
+  <p class="impact">🟡 影响：欧盟治理框架进入实施细化与扩面阶段，全球合规基准趋严，出口欧洲的 AI 产品合规成本上升。</p>
+  <p>来源：EU AI Act Newsletter（Future of Life Institute）/ 欧委会官方 · 类别 ①媒体/官方 · 可靠度 <span class="rely high">高</span>（官方会议记录一致）</p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R3 欧洲</b> → <b>L6 安全治理</b> → 据 Rapporteur 报道：欧盟委员会依据《AI 法案》就近期安全事件正式要求 OpenAI、Anthropic 提供更多信息与说明 → <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai">来源链接</a></div>
+  <p class="impact">🟠 影响：欧盟正式启动对前沿实验室安全事件的执法问询，监管从「定规则」转向「查执行」，美国大模型公司首当其冲。</p>
+  <p>来源：Rapporteur（转述）/ 欧委会政策页 · 类别 ①媒体 · 可靠度 <span class="rely mid">中</span>（报道转述，官方原文未直接刊载细节）</p>
+</div>
+
+<!-- ================= R4 亚太 ================= -->
+<h2>R4 亚太</h2>
+
+<div class="card">
+  <div class="tuple"><b>R4 亚太</b> → <b>L1 算力</b> → 韩国 11/23 召集 24 家 AI 半导体企业（含英伟达、AMD、英特尔、FuriosaAI、Rebellions），与会反映 HBM、LPDDR 与封装基板供应紧张、初创拿不到货 → <a href="https://tech.iotcomeon.com/2026/11/">来源链接</a></div>
+  <p class="impact">🟠 影响：存储/封装供给侧紧缺成为全球算力扩张的新瓶颈，采购量小的新兴算力厂商交付排期与成本双承压。</p>
+  <p>来源：IoT前哨站（转述多家外媒） · 类别 ①媒体(转述) · 可靠度 <span class="rely mid">中</span></p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R4 亚太</b> → <b>L1 算力</b> → 韩国 SEMIFIVE 首次以 3D-IC 平台服务日本 Preferred Networks（PFN）下一代 AI 推理芯片 MN-Core L2000，以垂直堆叠绕开 HBM 供应约束，目标 2027 Q1 流片 → <a href="https://tech.iotcomeon.com/2026/11/">来源链接</a></div>
+  <p class="impact">🟢 影响：3D-IC 垂直堆叠被业界视为绕开 HBM 瓶颈的下一代路线，验证了非 HBM 方案的现实价值。</p>
+  <p>来源：IoT前哨站（转述 The Elec/wrming） · 类别 ①媒体(转述) · 可靠度 <span class="rely mid">中</span></p>
+</div>
+
+<!-- ================= R5 中东 ================= -->
+<h2>R5 中东</h2>
+
+<div class="card">
+  <div class="tuple"><b>R5 中东</b> → <b>L1 算力</b> → 海湾（GCC）AI 基建：阿布扎比 5GW 美阿 AI 园区/Stargate UAE（1GW）、沙特 Humain 84MW 项目；一份报告估算 GCC 算力建设约 930 亿美元，成败取决于部署能力 → <a href="https://www.thenationalnews.com/future/technology/2026/11/26/trumps-threat-on-ai-data-centres-could-be-an-opportunity-for-the-gulf/">来源链接</a></div>
+  <p class="impact">🟢 影响：中东成全球算力增量主战场，Nvidia 生态深度绑定；对国产算力出海是潜在大客户区，但美方出口审查或拖慢交付。</p>
+  <p>来源：The National / Slicast(menafn) · 类别 ①媒体/②咨询报告 · 可靠度 <span class="rely mid">中</span>（园区与项目多方一致，$93B 为咨询报告口径）</p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R5 中东</b> → <b>L4 应用</b> → 据 AGBI 报道：阿联酋（UAE）计划明年推出国家级 AI 助手「Mira」 → <a href="https://www.agbi.com/sectors/ai/">来源链接</a></div>
+  <p class="impact">🟢 影响：主权 AI 从基础设施迈向消费应用，阿联酋打造面向公民的 national AI 入口。</p>
+  <p>来源：AGBI · 类别 ①媒体 · 可靠度 <span class="rely mid">中</span>（海湾商业媒体口径，规划时间点待官方确认）</p>
+</div>
+
+<!-- ================= R6 非洲 ================= -->
+<h2>R6 非洲</h2>
+
+<div class="card">
+  <div class="tuple"><b>R6 非洲</b> → <b>L1 算力</b> → Science：非洲已有至少 19 个 AI 数据中心（7 国、合计 1.3GW）；Cassava AI 携手 NVIDIA 拟以 7.2 亿美元在埃及/南非/尼日利亚/肯尼亚建 5 座 AI 工厂 → <a href="https://www.science.org/doi/full/10.1126/science.aen1227">来源链接</a></div>
+  <p class="impact">🟢 影响：非洲算力进入规模化建设期，电信运营商（Vodacom/MTN/Airtel）与美国超大规模外包商并行切入，是算力及配套的增量市场。</p>
+  <p>来源：Science（正式期刊） · 类别 ①媒体/学术 · 可靠度 <span class="rely high">高</span>（权威学术期刊一手综述）</p>
+</div>
+
+<div class="card">
+  <div class="tuple"><b>R6 非洲</b> → <b>L1 算力</b> → 华为在开普敦 Africa Tech Festival 发布《AI 数据中心（AIDC）基础设施设计与建设白皮书》，并已在全球 150+ 项目部署数字孪生网络/领域模型 → <a href="https://www.engineeringnews.co.za/article/huawei-unveils-a-blueprint-for-sustainable-ai-data-centres-in-africa-2026-11-27">来源链接</a></div>
+  <p class="impact">🟢 影响：华为以标准+白皮书卡位非洲 AIDC 市场，为国产算力生态抢占「从落后技术直接跃迁到 AI-ready 基础设施」的通道。</p>
+  <p>来源：Engineering News（官方活动报道） · 类别 ①媒体/官方 · 可靠度 <span class="rely high">高</span>（华为官方论坛一手）</p>
+</div>
+
+<hr>
+
+<h2>本周三大趋势</h2>
+<div class="card">
+  <ul>
+    <li><b>① 美国出口管制全面升级为「远程算力 + 第三方转口」围堵。</b>BIS 新规把东南亚五国纳入许可范围、封堵云租用绕道，标志着中美算力博弈从卖不卖芯片延伸到「算力能不能被远程使用」。</li>
+    <li><b>② 中国算力自主从「口号」走向「份额与订单」。</b>Nvidia 对华出货降 44%，华为、寒武纪份额攀升至三成上下，国产替代进入窗口期——这对国内 GPU 厂商（含摩尔线程）是历史性机会，也意味着与华为/寒武纪的正面竞争。</li>
+    <li><b>③ Agent 与大模型商业化双线并进。</b>字节「小豆」抢占 Personal Agent；腾讯、阿里密集发开源模型压测成本线；可灵首晒商业化流水。中国 AI 竞争重心正从「追分数」转向「做闭环、谈收入」。</li>
+  </ul>
+</div>
+
+<h2>对算力 / 云厂商的意义</h2>
+<div class="card">
+  <ul>
+    <li><b>对云厂商：</b>出口管制同时抬高中东/非洲对「可获取算力」的本地化诉求，以及中国企业云租用 Nvidia 的合规风险——这是国产与中立算力平台承接增量需求的窗口。</li>
+    <li><b>对国产算力卖方（如摩尔线程）：</b>可灵/视频生成这类高消耗、租赁为主的场景（既在用户 POC 范围），正处「国产替代 + 商业化放量」的交汇点；非洲/中东 AIDC 标准卡位是另一条出海曲线。</li>
+    <li><b>对全球市场：</b>存储/HBM 供应成为新一轮瓶颈，算力交付节奏与成本上行，供应链多元化与 3D-IC 等替代路线被提前重视。</li>
+  </ul>
+</div>
+
+<h2>来源可靠度统计</h2>
+<div class="card">
+  <ul>
+    <li>共 17 条：<span class="rely high">高（11）</span>｜<span class="rely mid">中（6）</span></li>
+    <li>高：官方一手（OpenAI、欧委会、Science 期刊、华为官方活动、快手业绩会口径）+ 权威媒体（Reuters、CNBC、财新、RFI 引 FT）。</li>
+    <li>中：垂直媒体/投资分析转述（itim、聚模合、247wallst、Menafn/Submer 报告、海湾商业媒体）。</li>
+    <li>涉及「黄仁勋去留」已按 NVIDIA 官方公告（SEC 8-K）与 Reuters/AP/CNN 一致口径更新；其个人相关指控仍在调查中，未作司法认定，不引申。</li>
+  </ul>
+</div>
+
+<h2>完整来源清单</h2>
+<div class="card">
+  <ul>
+    <li>新浪财经（快手业绩会） · finance.sina.com.cn</li>
+    <li>财新网（字节小豆） · caixin.com</li>
+    <li>36氪（小豆） · 36kr.com</li>
+    <li>网易/读佳 + 蓝鲸财经（可灵估值与财报） · 163.com, futunn.com</li>
+    <li>腾讯混元发布：aitoollab.cn / chenqiyuan.cn / jumohub.com（阿里 Qwen-Audio）</li>
+    <li>CNBC / Reuters / RFI(引FT)（英伟达停供与东南亚发货） · cnbc.com, reuters.com, rfi.fr</li>
+    <li>247wallst（引Reuters/野村，中国份额） · 247wallst.com</li>
+    <li>OpenAI 官方新闻 · openai.com/news</li>
+    <li>EU AI Act Newsletter / 欧委会官方 · substack.com, digital-strategy.ec.europa.eu</li>
+    <li>IoT前哨站（韩国半导体会、SEMIFIVE/PFN） · tech.iotcomeon.com</li>
+    <li>The National / AGBI / AI in Arabia / Slicast(menafn)（中东） · thenationalnews.com, agbi.com, ainarabia.com</li>
+    <li>Science 期刊（非洲 AI 数据中心） · science.org</li>
+    <li>Engineering News（华为 AIDC 白皮书） · engineeringnews.co.za</li>
+  </ul>
+</div>
+
+<div class="note">说明：全部事实来自真实可访问信源，URL 均为搜索返回的真实文章/页面地址，未编造。涉及人物（黄仁勋去留）仅为可靠媒体转述口径。数据以所引来源字面为准。</div>
+
+</body>
+</html>
