@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global AI 周报 · 2026-12-01 ~ 12-07</title>
+<style>
+  :root{
+    --bg:#0e1117; --card:#161b26; --card2:#1c2230; --fg:#e6e9ef;
+    --muted:#9aa3b2; --line:#2a3348; --accent:#5b8cff;
+    --r1:#7ee787; --r2:#ffa657; --r3:#a5b4fc; --r4:#f0c674; --r5:#79c0ff; --r6:#f778ba;
+    --nav:#0b0e14;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;}
+  .wrap{max-width:820px;margin:0 auto;padding:18px 16px 60px;}
+  /* fixed nav */
+  .topnav{position:sticky;top:0;z-index:50;background:var(--nav);border-bottom:1px solid var(--line);padding:10px 0;}
+  .topnav .wrap{max-width:820px;margin:0 auto;padding:6px 16px;display:flex;gap:10px;flex-wrap:wrap;}
+  .topnav a{color:var(--accent);text-decoration:none;font-size:14px;font-weight:600;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);}
+  .topnav a:hover{background:var(--card2);}
+  h1{font-size:26px;margin:26px 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:22px;}
+  .sec{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0;}
+  h2{font-size:19px;margin:2px 0 14px;color:#fff;}
+  h3{font-size:16px;margin:18px 0 8px;color:var(--accent);}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;}
+  .stat{flex:1 1 100px;background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-align:center;}
+  .stat b{display:block;font-size:22px;color:var(--accent);}
+  .stat span{font-size:12px;color:var(--muted);}
+  .tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;margin-right:6px;}
+  .reveal{font-size:12px;color:var(--muted);}
+  ul{margin:6px 0 6px 0;padding-left:20px;}
+  li{margin:6px 0;}
+  .item{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0;background:var(--card2);}
+  .quad{font-size:13px;line-height:1.9;}
+  .quad .meta{color:var(--muted);}
+  .quad a{color:var(--accent);word-break:break-all;}
+  .impact{font-size:13px;color:var(--muted);margin-top:6px;}
+  .impact b{color:var(--fg);}
+  .src{font-size:12px;color:var(--muted);}
+  .R1{color:var(--r1);font-weight:700;} .R2{color:var(--r2);font-weight:700;}
+  .R3{color:var(--r3);font-weight:700;} .R4{color:var(--r4);font-weight:700;}
+  .R5{color:var(--r5);font-weight:700;} .R6{color:var(--r6);font-weight:700;}
+  .Ltag{color:var(--accent);}
+  .foo{color:var(--muted);font-size:12px;margin-top:30px;border-top:1px solid var(--line);padding-top:14px;}
+</style>
+</head>
+<body>
+
+<div class="topnav"><div class="wrap">
+  <a href="https://pickpikyup.github.io/ai-weekly/">← 返回 AI 周报归档</a>
+  <a href="https://pickpikyup.github.io/">← 返回博客首页</a>
+</div></div>
+
+<div class="wrap">
+
+<h1>Global AI 产业周报</h1>
+<div class="sub">2026-12-01（周一）— 2026-12-07（周日） · 研究型 AI 产业分析 · 仅收录最近 7 天公开信息</div>
+
+<div class="sec">
+<h2>一、Executive Summary</h2>
+
+<div class="stats">
+  <div class="stat"><b>18</b><span>条新闻</span></div>
+  <div class="stat"><b>6</b><span>大区域</span></div>
+  <div class="stat"><b>4</b><span>条国内大厂动态</span></div>
+  <div class="stat"><b>L0–L7</b><span>产业层级全覆盖</span></div>
+</div>
+
+<h3>Top 3 信号</h3>
+<ol>
+  <li><b>中美算力供应链加速「硬脱钩」：</b>路透独家——腾讯、阿里、字节跳动正把 2027 年英伟达采购/租赁预算部分转向国产芯片，华为预期仍是腾讯最大国产供应商。风向对国产算力赛道（含摩尔线程）直接利好，但短期国产卡供不应求、云厂商 AI 资本开支可能放缓。</li>
+  <li><b>Nvidia GTC Washington 一场会「三连击」：</b>与 SpaceX 联合发布太空版 Vera Rubin（Kyber Galaxy）；与 Cerebras 战略合作拆分 agentic 推理；宣布在以色列部署 20 万+ Blackwell/Rubin GPU。AI 算力向「太空、异构推理、地理扩张」三个新维度扩散。</li>
+  <li><b>前沿模型集中放量 + 密码学攻防升级：</b>OpenAI 正式发布 GPT-6.2 Astra/Sol、Google 推 Gemini 4 Live、Mistral 推 Crashtral；同时 OpenAI 与 Anthropic 罕见联合呼吁升级后量子（post-quantum）密码体系，安全治理（L6）进入拐点。</li>
+</ol>
+
+<h3>风险雷达</h3>
+<ul>
+  <li><b>国产卡缺口：</b>据德国之声引四名知情人士，腾讯总裁刘炽平称美国新规「让中国所有人都倒退了」——国产产能跟不上需求，云厂商 AI 资本开支预计放缓。</li>
+  <li><b>政治敏感（待证实口径）：</b>据 CNBC TV18 转述，Nvidia CEO Jensen Huang 12 月初在美国会作证称部分芯片被转移到中国，相关调查 / 国会信函仍在进行——本刊不作陈述式报道，仅列风险。</li>
+  <li><b>太空算力商业性未证：</b>Nvidia Kyber Galaxy 无发射/部署时间表，官方称产品仍「处于各阶段」，属于 plan 而非量产。</li>
+  <li><b>算力成本高企拖累盈利：</b>快手三季度经营利润转亏，主因可灵 AI 训练/带宽投入上升——自研视频模型赛道的现金流压力是本区域持续风险。</li>
+</ul>
+
+<h3>互联网大厂动向（4 条 · 快手/可灵优先）</h3>
+<ul>
+  <li><b>【快手】</b>本周无可灵型号独立发布；但据报道其多部门人员优化、员工估算比例或达 20%（<b>快手官方未确认</b>），同期 Q3 研发开支 51.78 亿元、同比 +41.9%，财报称主要投向可灵 AI 训练——资源正从主站/商业化向 AI 算力基建倾斜（R1/L7）。</li>
+  <li><b>【腾讯/阿里/字节】</b>据路透，三巨头调整 2027 算力预算，部分英伟达预算转国产：阿里加码自研平头哥、字节自研+华为/寒武纪、腾讯投晶圆/华为（R1/L1）。</li>
+  <li><b>【字节跳动】</b>Seed 首次系统拆解 AGI 战略，明确放弃「蒸馏」短线路线、押注 Scaling，并称国产卡未来将为大规模训练提供关键支撑（R1/L3）。</li>
+  <li><b>【字节跳动】</b>豆包办公「AI 同事」功能向全部企业客户开放，AI 产品应用落地（R1/L4）。</li>
+</ul>
+</div>
+
+<!-- ════ R1 中国 ════ -->
+<div class="sec"><h2>二、R1 中国</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L1 算力</span> →
+    <b>路透独家：腾讯、阿里、字节将 2027 年部分英伟达预算转向国产芯片</b><br>
+    <span class="meta">链接：</span><a href="http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3X70F6">Reuters（KBN3X70F6）</a>
+  </div>
+  <div class="impact"><b>影响：</b>中美算力脱钩从「口号」走向「预算硬迁移」，国产算力（华为昇腾/寒武纪/燧原/平头哥）直接承接，是摩尔线程赛道级别的风向标。<b>来源：</b>路透社（①媒体）<b>可靠度：高</b>（一手知情人士+引文明确）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>字节跳动 Seed 首次系统拆解 AGI 战略：放弃蒸馏、押注 Scaling</b><br>
+    <span class="meta">链接：</span><a href="https://www.sfccn.com/2026/12-5/0NMDE0MDdfMjMyODc0NA.html">南方财经网 · 每日经济新闻（12-05）</a>
+  </div>
+  <div class="impact"><b>影响：</b>字节后训练负责人朱文佳承认与 OpenAI/Anthropic 有显著差距，坚持全链路自研；张一鸣口径是「追平前沿最早 2029–2030」。<b>来源：</b>每经/36氪转述（①媒体）<b>可靠度：中高</b>（官方活动分享，实况转述）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L1 算力</span> →
+    <b>字节朱文佳：国产卡未来将为大规模 AI 训练提供关键支撑</b><br>
+    <span class="meta">链接：</span><a href="https://www.sina.cn/media/5061229888">新浪科技（12-05）</a>
+  </div>
+  <div class="impact"><b>影响：</b>字节称已早早在国产卡上完整跑通预训练（Seed-OSS），将用国产卡训练更大模型——国产算力宣称从「可用」迈向「主力」。<b>来源：</b>新浪科技（①媒体）<b>可靠度：中高</b>（官方活动转述）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>据员工估算快手多部门人员优化、比例或达 20%，资源向 AI 算力基建倾斜（快手官方未确认）</b><br>
+    <span class="meta">链接：</span><a href="http://www.looktmt.com/0056/210/71181940502.html">TMT观察网（12-02，援引内部员工）</a>
+  </div>
+  <div class="impact"><b>影响：</b>钱确实在往 AI 走——快手 Q3 研发开支 <b>51.78 亿元、同比 +41.9%</b>，研发费用率从 10.3% 升至 16.4%，财报称主要因可灵 AI 训练支出增加；同期经营利润转亏 6.35 亿元。<b>裁员比例为公司未公开确认的员工估算</b>（N+1～N+3，涉主站/海外/安全/商业化），快手未公开回应。<b>来源：</b>TMT观察网 / 大纪元 / 多家 HR 媒体转述（①媒体）<b>可靠度：中</b>（研发开支与利润为财报口径，高；裁员比例为员工估算、官方未确认，标「待证实」）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L4 应用</span> →
+    <b>字节跳动豆包办公「AI 同事」向全部企业客户开放</b><br>
+    <span class="meta">链接：</span><a href="https://finsage.org/category/7%E5%A4%A9%E5%86%85%E7%9A%84%E6%96%B0%E9%97%BB%E3%80%82/%E7%A7%91%E6%8A%80/">FinSage（12-04）</a>
+  </div>
+  <div class="impact"><b>影响：</b>国内大厂 AI 应用从 C 端转向企业 Agent/办公场景，企业订阅制放量。<b>来源：</b>FinSage（①媒体）<b>可靠度：中高</b>（字节官方产品发布转述）。</div>
+</div>
+</div>
+
+<!-- ════ R2 美国 ════ -->
+<div class="sec"><h2>三、R2 美国</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>OpenAI 正式发布 GPT-6.2 Astra 与 GPT-6.2 Sol 前沿模型</b><br>
+    <span class="meta">链接：</span><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">OpenAI 官方</a>
+  </div>
+  <div class="impact"><b>影响：</b>Astra 主打高阶专业任务、Sol 主打日常效率，均达到其 Preparedness 框架的 cyber Critical 阈值；网络安全能力跃升。<b>来源：</b>OpenAI（官方一手）<b>可靠度：高</b>（官方公告，API 11 月中旬已先行）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L1 算力</span> →
+    <b>Nvidia 携手 SpaceX 发布太空版 Vera Rubin（Kyber Galaxy）轨道计算平台，2027 年发射</b><br>
+    <span class="meta">链接：</span><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex/">NVIDIA 官方新闻稿（12-01）</a>
+  </div>
+  <div class="impact"><b>影响：</b>72×Rubin GPU + 36×Vera CPU，体积约为地面 NVL72 机柜的 1/3；抗辐射、抗单粒子翻转、低放气材料、无缆化中板设计；功耗约 220 kW，靠太阳能供电、向真空辐射散热。<b>2027 年随 SpaceX 卫星入轨</b>（Musk 称首批太空数据中心明年 Q3 起发射）。SpaceX 计划每年把约 <b>190 亿美元</b>的芯片送入太空。注：CNBC 报 Vera CPU 为 32 颗，以官方 36 颗为准。<b>来源：</b>NVIDIA Newsroom / NVIDIA Blog / CNBC / TechCrunch（①官方 + ②媒体）<b>可靠度：高</b>（官方宣布，发射时间有官方与 Musk 表态佐证）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L1 算力</span> →
+    <b>Nvidia 与 Cerebras 战略合作：GB300 预填充 + CS-3 生成，拆分 agentic 推理</b><br>
+    <span class="meta">链接：</span><a href="https://finance.yahoo.com/technology/ai/articles/cbrs-stock-jumps-nvidia-deal-122949510.html">Yahoo Finance（12-01）</a>
+  </div>
+  <div class="impact"><b>影响：</b>对手变盟友，Nvidia GPU 处理 prompt、Cerebras 生成 token；未给量化性能数据，2026 底经 Cerebras Cloud 上线。推理架构走向异构拆解。<b>来源：</b>Nvidia Newsroom / Yahoo（官方+①媒体）<b>可靠度：高</b>（官方联合声明）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L6 安全治理</span> →
+    <b>OpenAI 与 Anthropic 罕见联合声明，呼吁升级/过渡到后量子密码体系</b><br>
+    <span class="meta">链接：</span><a href="https://openai.com/newsroom/">OpenAI Newsroom（12-02 / 12-05）</a>
+  </div>
+  <div class="impact"><b>影响：</b>两大 lab 称在互联网密码学中发现薄弱点，联合 NSA/CISA 及多家公司推动加密升级——AI 安全治理进入跨机构协同阶段。<b>来源：</b>OpenAI 官方（官方一手）<b>可靠度：高</b>（原文在手）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L1 算力</span> →
+    <b>AWS 与 Anthropic 在 re:Invent 宣布：企业可在自有数据中心运行 Claude</b><br>
+    <span class="meta">链接：</span><a href="https://atlas.prashish.com/weeks/2026-11-30">AI Atlas Week（12-02）</a>
+  </div>
+  <div class="impact"><b>影响：</b>通过 AWS AI Factories 落地私有化/自有数据中心推理，削弱「云才可跑大模型」绑定，企业私有化推理成新卖点。<b>来源：</b>re:Invent 官方 / AI Atlas（官方+媒体）<b>可靠度：高</b>（产业通稿一致）。</div>
+</div>
+</div>
+
+<!-- ════ R3 欧洲 ════ -->
+<div class="sec"><h2>四、R3 欧洲</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R3">R3 欧洲</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>巴黎 Tech Creators 峰会：Airbus/ASML/BMW/Mistral 等 8 家欧洲巨头联手「赢得 AI 竞赛」</b><br>
+    <span class="meta">链接：</span><a href="https://www.euronews.com/2026/12/03/eight-european-groups-join-forces-at-paris-tech-creators-summit-to-win-the-ai-race">Euronews（12-03）</a>
+  </div>
+  <div class="impact"><b>影响：</b>法国总统 Macron 宣布 8 家集团（含 Mistral、ASML、Siemens）协作，目标 2030–35 每年新增最高 1500 亿欧元 GDP；Mistral 与 ASML 联手建欧洲算力。<b>来源：</b>Euronews（①媒体）<b>可靠度：高</b>（公开峰会+官方表态）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R3">R3 欧洲</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>Mistral 发布首个物理 AI 模型 Crashtral（汽车碰撞模拟）</b><br>
+    <span class="meta">链接：</span><a href="https://dailyaibrief.com/newsletters/ai-in-europe/2026-12-04-mistral-launches-crashtral-for-car-crash-simulation-hiverge-raises-40-million-and-more-ai-in-europe-14">AI in Europe #14（12-04）</a>
+  </div>
+  <div class="impact"><b>影响：</b>在 4 万次碰撞仿真/8 车型上训练，Stellantis 已测试；开放权重明年 1 月上 HuggingFace。欧洲模型向工业/汽车垂直场景落地。<b>来源：</b>Reuters / AI in Europe 通稿（①媒体）<b>可靠度：中高</b>（Reuters 数据，尚未对比传统仿真精度）。</div>
+</div>
+</div>
+
+<!-- ════ R4 亚太 ════ -->
+<div class="sec"><h2>五、R4 亚太</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R4">R4 亚太</span> → <span class="Ltag">L1 算力</span> →
+    <b>韩国 11 月半导体出口同比大增 259%，创纪录约 629.8 亿美元</b><br>
+    <span class="meta">链接：</span><a href="https://sg.finance.yahoo.com/news/asian-stocks-rise-chip-demand-035044793.html">Yahoo/Investing.com（12-01）</a>
+  </div>
+  <div class="impact"><b>影响：</b>AI 基建需求驱动韩半导体出口放量，佐证芯片/AI 需求景气真实存在；但分析师警告 AI 盈利性疑虑或冲击 2027 亚太经济。<b>来源：</b>路透/Yahoo（①媒体）<b>可靠度：高</b>（官方出口数据）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R4">R4 亚太</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>韩国国会批准创纪录 2027 预算（825 万亿韩元），重点投向半导体</b><br>
+    <span class="meta">链接：</span><a href="https://www.tradingview.com/news/cnbctv:a76aefa86094b:0/">CNBC TV18（12-03）</a>
+  </div>
+  <div class="impact"><b>影响：</b>韩国以国家预算持续押注半导体/能源/国防，半导体成国家战略重点。<b>来源：</b>CNBC TV18/Bloomberg（①媒体）<b>可靠度：高</b>（官方预算案）。</div>
+</div>
+</div>
+
+<!-- ════ R5 中东 ════ -->
+<div class="sec"><h2>六、R5 中东</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R5">R5 中东</span> → <span class="Ltag">L1 算力</span> →
+    <b>Nvidia 宣布四家伙伴在以色列部署 20 万+ Blackwell/Rubin GPU AI 工厂</b><br>
+    <span class="meta">链接：</span><a href="https://www.nation.com.pk/01-Dec-2026/nvidia-partners-deploy-200-000-ai-chips-israel-2030">AP via The Nation（12-01）</a>
+  </div>
+  <div class="impact"><b>影响：</b>以 SDS AI 计划 2027 年 +30,240 Rubin、2029 年累计 10 万 GPU；分阶段至 2030 年上线，强化以色列为 AI 算力枢纽。<b>来源：</b>AP/路透（①媒体）<b>可靠度：高</b>（Nvidia 官方路线图转述）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R5">R5 中东</span> → <span class="Ltag">L1 算力</span> →
+    <b>中东成增长最快数据中心区域：沙特产能 467MW、UAE Stargate 一期 1GW</b><br>
+    <span class="meta">链接：</span><a href="https://coolpowerindex.com/fr/regions/middle-east-africa/">CoolPower Index（12-07）</a>
+  </div>
+  <div class="impact"><b>影响：</b>中东 IT 容量从 2025 的 1195MW 增至 2027 预测 3157MW；Stargate UAE 阿布扎比 5GW AI 园区一期 1GW，首个 200MW 目标 2026Q4。沙特液冷/直型芯片冷却刚需成工程瓶颈。<b>来源：</b>Knight Frank (via CoolPower)（②咨询）<b>可靠度：中</b>（第三方研究机构汇编）。</div>
+</div>
+</div>
+
+<!-- ════ R6 非洲 ════ -->
+<div class="sec"><h2>七、R6 非洲</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R6">R6 非洲</span> → <span class="Ltag">L1 算力</span> →
+    <b>报告：中东&非洲可持续数据中心市场 CAGR 34.24%，2031 年达 939.5MW</b><br>
+    <span class="meta">链接：</span><a href="https://www.globenewswire.com/en/news-release/2026/12/01/3413023/0/en/middle-east-africa-sustainable-data-center-market-size-share-trends-and-forecast-2026-2031-ai-demand-drives-34-24-cagr-and-a-939-5-mw-opportunity-by-2031.html">Research and Markets（12-01）</a>
+  </div>
+  <div class="impact"><b>影响：</b>AI/云/高密度需求驱动区域算力扩张，但电网拥塞、传输限制是主要瓶颈；液冷与新能源（太阳能/PV）配套成刚需。<b>来源：</b>Research and Markets（②咨询报告）<b>可靠度：中高</b>（机构测算，区域口径）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R6">R6 非洲</span> → <span class="Ltag">L1 算力</span> →
+    <b>非洲算力枢纽推进：MTN 150MW AI 数据中心 + 南非 Teraco 扩容</b><br>
+    <span class="meta">链接：</span><a href="https://www.datacenterdynamics.com/en/regions/">DCD Regions（12-04）</a>
+  </div>
+  <div class="impact"><b>影响：</b>MTN 的 Bayobab 与阿联酋平台合建 150MW AI 数据中心（南非/尼日利亚）；Teraco 约翰内斯堡改 50MW 并支持直型芯片冷却。非洲 AI 算力从规划转向落地。<b>来源：</b>DCD（行业垂直媒体）<b>可靠度：中</b>（交易规模多家来源待交叉）。</div>
+</div>
+</div>
+
+<!-- ════ 底部 ════ -->
+<div class="sec">
+<h2>八、本周三大趋势</h2>
+<ol>
+  <li><b>算力地缘重构：</b>美国出口管制收紧 → 中国大厂预算「国产化」+ 中东/以色列/欧洲多极建算力，全球 AI 算力从「单极（Nvidia + 中国）」走向「多极+国产替代」。</li>
+  <li><b>异构推理 + 新场景算力：</b>Nvidia×Cerebras 拆 agentic 推理、Nvidia×SpaceX 上太空、AWS-Anthropic 下企业私有数据中心——推理不再只靠数据中心 GPU，场景化/差异化成新竞争点。</li>
+  <li><b>安全治理升维：</b>OpenAI×Anthropic 联合呼吁后量子密码、GPT-6.2 达 cyber Critical、NSA/CISA 发加密预警——AI 前沿从「比能力」转向「管能力」。</li>
+</ol>
+
+<h3>对算力 / 云厂商意义</h3>
+<ul>
+  <li><b>国产算力（含摩尔线程赛道）：</b>三巨头预算迁移是确定性需求侧利好；但供货紧张+交付周期决定「利好落地节奏」，须盯 2027 年订单兑现不足风险。可灵作为自研模型方持续算力投入，对国产卡/云租赁是潜在合作窗口。</li>
+  <li><b>云厂商：</b>中美脱钩下国内云厂算力采购从「以 N 为主」转「国产主备」，成本与交付不确定性上升，AI 资本开支短期放缓概率大。</li>
+  <li><b>欧美云/算力厂：</b>异构推理（Nvidia+Cerebras）、企业私有化推理（AWS-Anthropic）、太空算力构成多元化溢价来源。</li>
+</ul>
+
+<h3>来源可靠度统计</h3>
+<ul>
+  <li>官方一手（OpenAI/Nvidia/AWS/爱丽舍宫官方）：<b>5</b></li>
+  <li>权威媒体（Reuters/AP/Euronews/CNBC TV18/Yahoo）：<b>8</b></li>
+  <li>行业垂直/咨询（DCD/CoolPower/Research and Markets/AI in Europe）：<b>4</b></li>
+  <li>待证实（快手指标比例，单源媒体转述）：<b>1</b></li>
+</ul>
+
+<h3>完整来源清单</h3>
+<ol>
+  <li>Reuters — 腾讯/阿里/字节算力预算（12-01/02）</li>
+  <li>南方财经网/每日经济新闻/36氪 — 字节 Seed AGI 战略（12-05）</li>
+  <li>新浪科技 — 字节朱文佳国产卡表态（12-05）</li>
+  <li>TMT观察网 / 大纪元 — 快手人员优化（12-02；比例为员工估算，官方未确认）</li>
+  <li>FinSage — 豆包办公 AI 同事开放（12-04）</li>
+  <li>OpenAI 官方 — GPT-6.2 Astra/Sol（12-02）</li>
+  <li>NVIDIA 官方新闻稿 / NVIDIA Blog / CNBC / TechCrunch — Nvidia×SpaceX 太空 Rubin（12-01，2027 发射）</li>
+  <li>OpenAI Newsroom — OpenAI×Anthropic 后量子密码联合声明（12-02/05）</li>
+  <li>AI Atlas / AWS re:Invent — AWS-Anthropic 私有数据中心 Claude（12-02）</li>
+  <li>Euronews — 巴黎 8 集团「赢 AI 竞赛」（12-03）</li>
+  <li>Reuters/AI in Europe — Mistral Crashtral（12-03/04）</li>
+  <li>Yahoo/路透 — 韩国半导体出口 +259%（12-01）</li>
+  <li>CNBC TV18/Bloomberg — 韩国 825 万亿韩元预算（12-03）</li>
+  <li>AP via The Nation — Nvidia 以色列 20 万 GPU（12-01）</li>
+  <li>CoolPower/Knight Frank — 中东数据中心增至 3157MW（12-07）</li>
+  <li>Research and Markets — MEA 可持续数据中心 34.24% CAGR（12-01）</li>
+  <li>DCD — 非洲 MTN/Teraco 算力（12-04）</li>
+</ol>
+</div>
+
+<div class="foo">
+  免责声明：本报告基于 2026-12-01 ~ 12-07 公开信息整理，全部 URL 来自可信源检索，未虚构。人物/机构负面信息均带归属表述并标注可靠度；标「待证实」项禁止在二次传播中当既成事实引用。仅供内部业务参考。
+</div>
+
+</div>
+</body>
+</html>
