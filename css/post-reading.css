@@ -1,0 +1,132 @@
+/*
+ * Post reading experience: wide tables & large images on phones / tablets.
+ * Loaded after bootstrap + hux-blog so it can override their defaults.
+ */
+
+/* ---------- Tables ---------- */
+
+.post-container .table-responsive {
+    width: 100%;
+    margin: 1.5em 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 1px solid #eee;
+    -webkit-overflow-scrolling: touch;
+    /* swiping to the edge of a table must not trigger browser back/forward or scroll chaining */
+    overscroll-behavior-x: contain;
+    /* skip layout/paint of off-screen tables; "auto" remembers the real size once rendered */
+    content-visibility: auto;
+    contain-intrinsic-size: auto 480px;
+}
+
+.post-container .table-responsive > .table {
+    margin-bottom: 0;
+}
+
+.post-container .table > thead > tr > th {
+    background: #f7f8fa;
+}
+
+/* hint shown (by JS) only when a table is wider than the screen */
+.post-container .table-scroll-hint {
+    display: block;
+    margin: 1.5em 0 -1.2em;
+    font-size: 12px;
+    color: #999;
+    text-align: right;
+}
+
+@media screen and (max-width: 991px) {
+    /* Bootstrap forces `white-space: nowrap` on every cell under 768px, which turns
+       10-column tables into a ~3000px wide strip. Let cells wrap instead. */
+    .post-container .table-responsive > .table > thead > tr > th,
+    .post-container .table-responsive > .table > tbody > tr > th,
+    .post-container .table-responsive > .table > tbody > tr > td {
+        white-space: normal;
+        min-width: 5.5em;
+        padding: 6px 8px;
+        font-size: 13px;
+        line-height: 1.5;
+        word-break: break-word;
+        overflow-wrap: anywhere;
+    }
+
+    /* keep the first column (row name) visible while swiping sideways */
+    .post-container .table-responsive > .table > thead > tr > th:first-child,
+    .post-container .table-responsive > .table > tbody > tr > td:first-child,
+    .post-container .table-responsive > .table > tbody > tr > th:first-child {
+        position: sticky;
+        left: 0;
+        z-index: 1;
+        background: #fff;
+        box-shadow: 1px 0 0 #e5e5e5;
+    }
+    .post-container .table-responsive > .table > thead > tr > th:first-child {
+        background: #f7f8fa;
+    }
+}
+
+/* ---------- Images ---------- */
+
+.post-container img {
+    height: auto;
+    max-width: 100%;
+}
+
+.post-container img.zoomable {
+    cursor: zoom-in;
+}
+
+.img-viewer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2000;
+    display: none;
+    overflow: auto;
+    background: rgba(0, 0, 0, 0.92);
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    cursor: zoom-out;
+}
+
+.img-viewer.open {
+    display: flex;
+}
+
+.img-viewer img {
+    margin: auto;
+    max-width: 100%;
+    max-height: 100%;
+    cursor: zoom-in;
+}
+
+/* tap the image again to view it at full resolution and pan around */
+.img-viewer.actual img {
+    max-width: none;
+    max-height: none;
+    cursor: zoom-out;
+}
+
+.img-viewer-close {
+    position: fixed;
+    top: 10px;
+    right: 14px;
+    z-index: 2001;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-size: 26px;
+    line-height: 40px;
+    text-align: center;
+}
+
+html.img-viewer-lock,
+html.img-viewer-lock body {
+    overflow: hidden;
+}
