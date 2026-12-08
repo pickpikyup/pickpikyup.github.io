@@ -314,6 +314,8 @@ html.lang-fr .fr { display: block; }
         return true;    
     }
 
+    // the catalog is only visible on large screens (visible-lg); skip it on phones/tablets
+    if (window.matchMedia && window.matchMedia("(min-width: 1200px)").matches) {
     generateCatalog(".catalog-body");
 
     // toggle side catalog
@@ -341,6 +343,7 @@ html.lang-fr .fr { display: block; }
             padding: 80
         });
     });
+    }
 </script>
 {% endif %}
 

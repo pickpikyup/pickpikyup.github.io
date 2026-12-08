@@ -29,8 +29,71 @@
 
 // responsive tables
 $(document).ready(function() {
-    $("table").wrap("<div class='table-responsive'></div>");
-    $("table").addClass("table");
+    var $tables = $(".post-container table").not(".table-responsive table");
+    $tables.addClass("table").wrap("<div class='table-responsive'></div>");
+
+    // tell the reader a table can be swiped sideways (only when it overflows)
+    // (off-screen tables are not laid out because of `content-visibility: auto`,
+    //  so each one is measured when it comes near the viewport)
+    function checkOverflow(el) {
+        var wide = el.scrollWidth > el.clientWidth + 2,
+            $prev = $(el).prev(".table-scroll-hint");
+        if (wide && !$prev.length) {
+            $(el).before("<small class='table-scroll-hint'>← 左右滑动查看完整表格 →</small>");
+        } else if (!wide && $prev.length) {
+            $prev.remove();
+        }
+    }
+    var $wrappers = $(".post-container .table-responsive");
+    if ($wrappers.length && "IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function(entries) {
+            entries.forEach(function(e) {
+                if (e.isIntersecting) checkOverflow(e.target);
+            });
+        }, { rootMargin: "300px 0px" });
+        $wrappers.each(function() { io.observe(this); });
+        var resizeTimer;
+        $(window).on("resize orientationchange", function() {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(function() {
+                $wrappers.each(function() { io.unobserve(this); io.observe(this); });
+            }, 200);
+        });
+    }
+});
+
+// tap a post image to view it full screen (tap again for full resolution)
+$(document).ready(function() {
+    var $imgs = $(".post-container img").filter(function() {
+        return !$(this).closest("a").length;
+    });
+    if (!$imgs.length) return;
+
+    var $viewer = $("<div class='img-viewer' role='dialog' aria-label='image viewer'>" +
+            "<button type='button' class='img-viewer-close' aria-label='close'>&times;</button>" +
+            "<img alt=''></div>").appendTo("body"),
+        $big = $viewer.find("img");
+
+    function close() {
+        $viewer.removeClass("open actual");
+        $("html").removeClass("img-viewer-lock");
+        $big.removeAttr("src");
+    }
+
+    $imgs.addClass("zoomable").on("click", function() {
+        $big.attr({ src: this.currentSrc || this.src, alt: this.alt || "" });
+        $viewer.addClass("open").scrollTop(0).scrollLeft(0);
+        $("html").addClass("img-viewer-lock");
+    });
+
+    $big.on("click", function(e) {
+        e.stopPropagation();
+        $viewer.toggleClass("actual");
+    });
+    $viewer.on("click", close);
+    $(document).on("keydown", function(e) {
+        if (e.keyCode === 27 && $viewer.hasClass("open")) close();
+    });
 });
 
 // responsive embed videos
@@ -47,38 +110,51 @@ jQuery(document).ready(function($) {
 
     //primary navigation slide-in effect
     if ($(window).width() > MQL) {
-        var headerHeight = $('.navbar-custom').height(),
-            bannerHeight  = $('.intro-header .container').height();     
-        $(window).on('scroll', {
-                previousTop: 0
-            },
-            function() {
-                var currentTop = $(window).scrollTop(),
-                    $catalog = $('.side-catalog');
+        var $nav = $('.navbar-custom'),
+            $catalog = $('.side-catalog'),
+            headerHeight = $nav.height(),
+            bannerHeight = $('.intro-header .container').height(),
+            previousTop = 0,
+            ticking = false,
+            navFixed = false,
+            navVisible = false,
+            catalogShown = false,
+            catalogFixed = null;
 
-                //check if user is scrolling up by mouse or keyborad
-                if (currentTop < this.previousTop) {
-                    //if scrolling up...
-                    if (currentTop > 0 && $('.navbar-custom').hasClass('is-fixed')) {
-                        $('.navbar-custom').addClass('is-visible');
-                    } else {
-                        $('.navbar-custom').removeClass('is-visible is-fixed');
-                    }
-                } else {
-                    //if scrolling down...
-                    $('.navbar-custom').removeClass('is-visible');
-                    if (currentTop > headerHeight && !$('.navbar-custom').hasClass('is-fixed')) $('.navbar-custom').addClass('is-fixed');
+        // read scrollTop once per frame and only touch the DOM when the state really changes
+        function update() {
+            ticking = false;
+            var currentTop = window.pageYOffset || document.documentElement.scrollTop;
+
+            if (currentTop < previousTop) {
+                //if scrolling up...
+                if (currentTop > 0 && navFixed) {
+                    if (!navVisible) { $nav.addClass('is-visible'); navVisible = true; }
+                } else if (navFixed || navVisible) {
+                    $nav.removeClass('is-visible is-fixed');
+                    navFixed = navVisible = false;
                 }
-                this.previousTop = currentTop;
+            } else {
+                //if scrolling down...
+                if (navVisible) { $nav.removeClass('is-visible'); navVisible = false; }
+                if (currentTop > headerHeight && !navFixed) { $nav.addClass('is-fixed'); navFixed = true; }
+            }
+            previousTop = currentTop;
 
+            //adjust the appearance of side-catalog
+            if (!catalogShown) { $catalog.show(); catalogShown = true; }
+            var shouldFix = currentTop > (bannerHeight + 41);
+            if (shouldFix !== catalogFixed) {
+                $catalog.toggleClass('fixed', shouldFix);
+                catalogFixed = shouldFix;
+            }
+        }
 
-                //adjust the appearance of side-catalog
-                $catalog.show()
-                if (currentTop > (bannerHeight + 41)) {
-                    $catalog.addClass('fixed')
-                } else {
-                    $catalog.removeClass('fixed')
-                }
-            });
+        window.addEventListener('scroll', function() {
+            if (!ticking) {
+                ticking = true;
+                window.requestAnimationFrame(update);
+            }
+        }, { passive: true });
     }
 });
