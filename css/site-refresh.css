@@ -206,3 +206,62 @@ blockquote,
 .post-container hr {
     border-color: var(--line);
 }
+
+/* ---------- Home: author card (phones / tablets only) ---------- */
+
+.author-card {
+    align-items: center;
+    gap: 14px;
+    margin: 0 0 22px;
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #fff;
+    color: var(--text);
+    text-decoration: none;
+}
+/* bootstrap's visible-xs / visible-sm set display:block; use flex instead */
+.author-card.visible-xs,
+.author-card.visible-sm {
+    display: none !important;
+}
+@media (max-width: 991px) {
+    .author-card.visible-xs,
+    .author-card.visible-sm {
+        display: flex !important;
+    }
+}
+.author-card:hover,
+.author-card:focus {
+    text-decoration: none;
+    color: var(--text);
+    border-color: #c9d8ea;
+}
+.author-card img {
+    flex: none;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    background: var(--soft);
+}
+.author-card-text {
+    flex: 1;
+    min-width: 0;
+    line-height: 1.5;
+}
+.author-card-text strong {
+    display: block;
+    font-size: 17px;
+}
+.author-card-text span {
+    display: block;
+    font-size: 13px;
+    color: var(--text-2);
+}
+.author-card-more {
+    flex: none;
+    font-size: 13px;
+    color: var(--brand);
+}
