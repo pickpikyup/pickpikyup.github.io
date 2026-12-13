@@ -1,40 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 306" font-family="-apple-system,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif">
-  <rect width="960" height="306" rx="16" fill="#f7f9fc"/>
-  <text x="480" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">LKOS 怎么回答一个问题</text>
-  <rect x="24" y="62" width="660" height="214" rx="14" fill="none" stroke="#2f6bff" stroke-dasharray="6 5"/>
-  <text x="40" y="86" font-size="13" font-weight="700" fill="#2f6bff">全部在你的 Mac 上完成（默认不联网）</text>
-  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
-  <g font-size="14" fill="#1f2937">
-    <rect x="44" y="110" width="140" height="140" rx="12" fill="#fff" stroke="#d6deeb"/>
-    <text x="114" y="140" text-anchor="middle" font-weight="700">你的资料</text>
-    <text x="114" y="168" text-anchor="middle" font-size="12" fill="#64748b">PDF · Word · PPT</text>
-    <text x="114" y="188" text-anchor="middle" font-size="12" fill="#64748b">表格 · Markdown</text>
-    <text x="114" y="208" text-anchor="middle" font-size="12" fill="#64748b">Obsidian · 备忘录</text>
-    <text x="114" y="228" text-anchor="middle" font-size="12" fill="#64748b">网页 · 电子书</text>
-    <rect x="224" y="110" width="140" height="140" rx="12" fill="#fff" stroke="#d6deeb"/>
-    <text x="294" y="140" text-anchor="middle" font-weight="700">建索引</text>
-    <text x="294" y="168" text-anchor="middle" font-size="12" fill="#64748b">切成文本块</text>
-    <text x="294" y="188" text-anchor="middle" font-size="12" fill="#64748b">bge-m3 向量</text>
-    <text x="294" y="208" text-anchor="middle" font-size="12" fill="#64748b">+ 关键词索引</text>
-    <text x="294" y="228" text-anchor="middle" font-size="12" fill="#64748b">闲时自动更新</text>
-    <rect x="404" y="110" width="120" height="140" rx="12" fill="#fff" stroke="#d6deeb"/>
-    <text x="464" y="140" text-anchor="middle" font-weight="700">检索</text>
-    <text x="464" y="168" text-anchor="middle" font-size="12" fill="#64748b">按意思找</text>
-    <text x="464" y="188" text-anchor="middle" font-size="12" fill="#64748b">+ 按原文找</text>
-    <text x="464" y="208" text-anchor="middle" font-size="12" fill="#64748b">合并排序</text>
-    <rect x="554" y="110" width="116" height="140" rx="12" fill="#fff" stroke="#d6deeb"/>
-    <text x="612" y="140" text-anchor="middle" font-weight="700">本机模型</text>
-    <text x="612" y="168" text-anchor="middle" font-size="12" fill="#64748b">Qwen3 4B</text>
-    <text x="612" y="188" text-anchor="middle" font-size="12" fill="#64748b">（Ollama）</text>
-    <rect x="730" y="110" width="206" height="140" rx="12" fill="#2f6bff"/>
-    <text x="833" y="146" text-anchor="middle" font-weight="700" fill="#fff">带出处的回答</text>
-    <text x="833" y="176" text-anchor="middle" font-size="12" fill="#dbe6ff">每句标 [1] [2]</text>
-    <text x="833" y="196" text-anchor="middle" font-size="12" fill="#dbe6ff">文件名 + 页码 / 幻灯片 / 行号</text>
-    <text x="833" y="216" text-anchor="middle" font-size="12" fill="#dbe6ff">点一下看原文</text>
-  </g>
-  <g stroke="#94a3b8" stroke-width="2" marker-end="url(#a)">
-    <line x1="186" y1="180" x2="220" y2="180"/><line x1="366" y1="180" x2="400" y2="180"/>
-    <line x1="526" y1="180" x2="550" y2="180"/><line x1="672" y1="180" x2="726" y2="180"/>
-  </g>
-  <text x="480" y="294" text-anchor="middle" font-size="12" fill="#64748b">也可以换成在线模型：只发检索到的片段，发送前可以逐段确认</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 700" width="640" height="700" font-family="-apple-system,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif">
+<rect width="640" height="700" rx="18" fill="#f5f7fb"/>
+<text x="320.0" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">LKOS 怎么回答一个问题</text>
+<rect x="20" y="88" width="600" height="446" rx="16" fill="none" stroke="#2f6bff" stroke-width="1.5" stroke-dasharray="7 6"/>
+<text x="604" y="80" text-anchor="end" font-size="15" font-weight="700" fill="#2f6bff">以上都在你的 Mac 上完成</text>
+<rect x="44" y="104" width="552" height="78" rx="14" fill="#fff" stroke="#d6deeb"/>
+<circle cx="84" cy="143" r="17" fill="#eef3ff"/><text x="84" y="149" text-anchor="middle" font-size="17" font-weight="700" fill="#2f6bff">1</text>
+<text x="118" y="137" font-size="21" font-weight="700" fill="#1f2937">你的资料</text>
+<text x="118" y="164" font-size="15.5" fill="#64748b">PDF、Word、PPT、表格、Markdown、Obsidian、备忘录…</text>
+<path d="M320.0 187 v22" stroke="#94a3b8" stroke-width="2.5"/><path d="M313.0 204 l7 9 l7 -9z" fill="#94a3b8"/>
+<rect x="44" y="216" width="552" height="78" rx="14" fill="#fff" stroke="#d6deeb"/>
+<circle cx="84" cy="255" r="17" fill="#eef3ff"/><text x="84" y="261" text-anchor="middle" font-size="17" font-weight="700" fill="#2f6bff">2</text>
+<text x="118" y="249" font-size="21" font-weight="700" fill="#1f2937">建索引</text>
+<text x="118" y="276" font-size="15.5" fill="#64748b">切成文本块，建向量索引和关键词索引；闲时自动更新</text>
+<path d="M320.0 299 v22" stroke="#94a3b8" stroke-width="2.5"/><path d="M313.0 316 l7 9 l7 -9z" fill="#94a3b8"/>
+<rect x="44" y="328" width="552" height="78" rx="14" fill="#fff" stroke="#d6deeb"/>
+<circle cx="84" cy="367" r="17" fill="#eef3ff"/><text x="84" y="373" text-anchor="middle" font-size="17" font-weight="700" fill="#2f6bff">3</text>
+<text x="118" y="361" font-size="21" font-weight="700" fill="#1f2937">检索</text>
+<text x="118" y="388" font-size="15.5" fill="#64748b">按意思找 + 按原文找，合并后挑出最相关的几段</text>
+<path d="M320.0 411 v22" stroke="#94a3b8" stroke-width="2.5"/><path d="M313.0 428 l7 9 l7 -9z" fill="#94a3b8"/>
+<rect x="44" y="440" width="552" height="78" rx="14" fill="#fff" stroke="#d6deeb"/>
+<circle cx="84" cy="479" r="17" fill="#eef3ff"/><text x="84" y="485" text-anchor="middle" font-size="17" font-weight="700" fill="#2f6bff">4</text>
+<text x="118" y="473" font-size="21" font-weight="700" fill="#1f2937">本机模型回答</text>
+<text x="118" y="500" font-size="15.5" fill="#64748b">Qwen3 4B（Ollama），只根据找到的资料写</text>
+<path d="M320.0 523 v34" stroke="#94a3b8" stroke-width="2.5"/><path d="M313.0 552 l7 9 l7 -9z" fill="#94a3b8"/>
+<rect x="44" y="564" width="552" height="78" rx="14" fill="#2f6bff" stroke="#2f6bff"/>
+<circle cx="84" cy="603" r="17" fill="#fff"/><text x="84" y="609" text-anchor="middle" font-size="17" font-weight="700" fill="#2f6bff">5</text>
+<text x="118" y="597" font-size="21" font-weight="700" fill="#fff">带出处的回答</text>
+<text x="118" y="624" font-size="15.5" fill="#dbe6ff">每条标 [1] [2]，点一下看原文和位置</text>
+<text x="320.0" y="678" text-anchor="middle" font-size="15" fill="#64748b">也可以换成在线模型：只发检索到的片段，发送前可以逐段确认</text>
 </svg>

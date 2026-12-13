@@ -97,12 +97,7 @@
                         👁 Visitors: <strong id="visitor-count" style="color: #2E86C1;">--</strong>
                     </span>
                     <br>
-                    Theme on <a href="{{ site.github_repo }}">GitHub</a> |
-                    <iframe
-                        style="margin-left: 2px; margin-bottom:-5px;"
-                        frameborder="0" scrolling="0" width="100px" height="20px"
-                        src="https://ghbtns.com/github-btn.html?user={{ site.github_username }}&repo={{ site.github_username }}.github.io&type=star&count=true" >
-                    </iframe>
+                    Theme on <a href="{{ site.github_repo }}">GitHub</a>
                 </p>
             </div>
         </div>
@@ -178,13 +173,6 @@
     }
 </script>
 
-<!--fastClick.js -->
-<script>
-    async("//cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.6/fastclick.min.js", function(){
-        var $nav = document.querySelector("nav");
-        if($nav) FastClick.attach($nav);
-    })
-</script>
 
 
 <!-- Google Analytics -->
@@ -242,39 +230,19 @@
 </script>
 
 
-<!-- Language Switcher Styles -->
-<style>
-.nav-lang-divider { color: #666; padding: 15px 2px !important; font-size: 14px; pointer-events: none; }
-.lang-btn { font-size: 12px !important; padding: 15px 8px !important; opacity: 0.55; transition: opacity 0.2s; cursor: pointer; }
-.lang-btn:hover { opacity: 0.85; }
-.lang-btn.active { opacity: 1; font-weight: 700; }
-@media (max-width: 767px) {
-    .nav-lang-divider { display: none; }
-    .lang-btn { padding: 10px 8px !important; }
-}
-
-/* Translation notice */
-.lang-notice { display: none; background: #fff3cd; color: #856404; text-align: center; padding: 6px 12px; font-size: 13px; border-bottom: 1px solid #ffc107; }
-html.lang-en .lang-notice, html.lang-fr .lang-notice { display: block; }
-
-/* About page language divs */
-.zh, .en, .fr { display: none; }
-html.lang-zh .zh { display: block; }
-html.lang-en .en { display: block; }
-html.lang-fr .fr { display: block; }
-</style>
 
 <script>
 (function() {
     var LANG_KEY = 'blog_lang';
-    var current = 'zh-CN';
+    var current = 'zh-CN', saved = null;
 
     try {
-        var saved = localStorage.getItem(LANG_KEY);
+        saved = localStorage.getItem(LANG_KEY);
         if (saved === 'en' || saved === 'fr') current = saved;
     } catch(e) {}
 
-    if (current === 'zh-CN') {
+    // follow the browser language only until the reader picks one (same rule as the script in <head>)
+    if (current === 'zh-CN' && saved !== 'zh-CN') {
         var n = navigator.language || '';
         if (n.startsWith('en')) current = 'en';
         else if (n.startsWith('fr')) current = 'fr';

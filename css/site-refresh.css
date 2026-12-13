@@ -1,0 +1,208 @@
+/*
+ * Site refresh: typography, colors and CJK-friendly text.
+ * Loaded after bootstrap / hux-blog / post-reading so it can override them.
+ */
+
+:root {
+    --brand: #2471a3;
+    --brand-dark: #1a5580;
+    --text: #2b2f36;
+    --text-2: #4b5260;
+    --muted: #8a919c;
+    --line: #e7eaef;
+    --soft: #f6f8fb;
+}
+
+/* Chinese first: PingFang / YaHei / Noto before Helvetica, so Latin and CJK share one family */
+body,
+h1, h2, h3, h4, h5, h6,
+.intro-header .post-heading .meta,
+.post-preview > .post-meta {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+        "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", "Helvetica Neue",
+        Arial, sans-serif;
+}
+
+body {
+    color: var(--text);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: var(--brand);
+}
+a:hover,
+a:focus {
+    color: var(--brand-dark);
+}
+
+/* Chinese has no italic face: browsers slant it artificially, which reads badly */
+blockquote,
+.post-content-preview,
+.post-preview > .post-meta,
+.intro-header .post-heading .meta {
+    font-style: normal;
+}
+
+/* ---------- Header ---------- */
+
+.intro-header .post-heading .meta {
+    font-size: 15px;
+    opacity: 0.85;
+}
+
+.intro-header .post-heading h1 {
+    line-height: 1.3;
+}
+
+/* ---------- Home: post list ---------- */
+
+.post-preview > a > .post-title {
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--text);
+}
+
+.post-preview > a > .post-subtitle {
+    color: var(--text-2);
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.post-preview > a:hover > .post-title,
+.post-preview > a:focus > .post-title {
+    color: var(--brand);
+}
+
+.post-content-preview {
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.75;
+    /* 3 lines max, so every card has the same rhythm */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+}
+
+.post-preview > .post-meta {
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.post-preview .preview-tag {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 0 8px;
+    border-radius: 999px;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    font-size: 12px;
+    line-height: 20px;
+    color: var(--text-2);
+}
+
+/* ---------- Post body ---------- */
+
+.post-container {
+    font-size: 16.5px;
+    line-height: 1.85;
+}
+
+@media (min-width: 768px) {
+    .post-container {
+        font-size: 17.5px;
+    }
+}
+
+.post-container p {
+    margin: 1.1em 0;
+}
+
+.post-container h2 {
+    font-size: 1.5em;
+    margin: 2em 0 0.8em;
+}
+
+.post-container h3 {
+    font-size: 1.22em;
+    margin: 1.6em 0 0.6em;
+}
+
+.post-container ul,
+.post-container ol {
+    margin-bottom: 1.4em;
+}
+
+.post-container li + li {
+    margin-top: 0.3em;
+}
+
+.post-container a {
+    color: var(--brand);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(36, 113, 163, 0.3);
+}
+.post-container a:hover,
+.post-container a:focus {
+    color: var(--brand-dark);
+    border-bottom-color: var(--brand-dark);
+}
+/* anchors around images / heading anchors shouldn't get the underline */
+.post-container a.anchorjs-link,
+.post-container a:has(> img) {
+    border-bottom: 0;
+}
+
+.post-container blockquote {
+    margin: 1.4em 0;
+    padding: 12px 18px;
+    color: var(--text-2);
+    font-size: 0.95em;
+    background: var(--soft);
+    border-left: 4px solid #c9d8ea;
+    border-radius: 0 8px 8px 0;
+}
+
+.post-container blockquote p {
+    margin: 0.4em 0;
+}
+
+.post-container :not(pre) > code {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: #f1f3f6;
+    color: #b42359;
+    font-size: 0.88em;
+}
+
+.post-container pre {
+    border-radius: 8px;
+    border-color: var(--line);
+    background: var(--soft);
+    font-size: 13.5px;
+}
+
+.post-container img {
+    border-radius: 6px;
+}
+
+/* app screenshots: a hairline frame so white UI doesn't melt into the page */
+.post-container img.screenshot {
+    border: 1px solid var(--line);
+    box-shadow: 0 6px 20px rgba(20, 40, 80, 0.08);
+}
+
+.post-container small.img-hint {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: -0.6em;
+}
+
+.post-container hr {
+    border-color: var(--line);
+}

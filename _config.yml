@@ -1,7 +1,7 @@
 # Site settings
 title: X Blog
 SEOTitle: X师傅的博客 | X Blog
-header-img: img/post-bg-hacker.jpg
+header-img: img/header-post.jpg
 email: xuanqi_huang@yeah.net
 description: "技术出身的ICT销售 · 大客户经理 · 数据科学 · 电信 · 健身 | X Blog"
 keyword: "Mr.X, X Blog, X师傅, ICT, 销售, 大客户经理, 数据科学, 深度学习, AI, 电信, 5G, python"
@@ -78,7 +78,9 @@ ba_track_id: edee28b37e71337176fe9ee8fa407ad9
              
 
 # Google Analytics
-ga_track_id: 'UA-169442149-1'            # Format: UA-xxxxxx-xx
+# Universal Analytics (UA-) stopped collecting data in July 2024, so loading it only costs a request.
+# To track again, create a GA4 property and add its gtag snippet.
+# ga_track_id: 'UA-169442149-1'
 ga_domain: auto               # 默认的是 auto, 这里我是自定义了的域名，你如果没有自己的域名，需要改成auto
 
 
