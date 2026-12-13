@@ -5,18 +5,31 @@
 
 /* ---------- Tables ---------- */
 
+/* outer wrapper: holds the swipe hint in reserved space, so showing it never changes the page height */
+.post-container .table-wrap {
+    position: relative;
+    margin: 1.5em 0;
+}
+
+.post-container .table-wrap.is-wide::before {
+    content: "\2190  \5de6\53f3\6ed1\52a8\67e5\770b\5b8c\6574\8868\683c  \2192";
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 12px;
+    line-height: 20px;
+    color: #999;
+}
+
 .post-container .table-responsive {
     width: 100%;
-    margin: 1.5em 0;
+    margin: 0;
     overflow-x: auto;
     overflow-y: hidden;
     border: 1px solid #eee;
     -webkit-overflow-scrolling: touch;
     /* swiping to the edge of a table must not trigger browser back/forward or scroll chaining */
     overscroll-behavior-x: contain;
-    /* skip layout/paint of off-screen tables; "auto" remembers the real size once rendered */
-    content-visibility: auto;
-    contain-intrinsic-size: auto 480px;
 }
 
 .post-container .table-responsive > .table {
@@ -27,16 +40,11 @@
     background: #f7f8fa;
 }
 
-/* hint shown (by JS) only when a table is wider than the screen */
-.post-container .table-scroll-hint {
-    display: block;
-    margin: 1.5em 0 -1.2em;
-    font-size: 12px;
-    color: #999;
-    text-align: right;
-}
-
 @media screen and (max-width: 991px) {
+    .post-container .table-wrap {
+        padding-top: 20px;
+    }
+
     /* Bootstrap forces `white-space: nowrap` on every cell under 768px, which turns
        10-column tables into a ~3000px wide strip. Let cells wrap instead. */
     .post-container .table-responsive > .table > thead > tr > th,

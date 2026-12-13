@@ -35,12 +35,15 @@ tags:
 1. **资料不出电脑**：索引、检索、回答默认都在本机完成，用的是本机的 Qwen3 4B 模型（通过 Ollama 运行），断网也能用。
 2. **每句话都有出处**：回答里的 [1]、[2] 对应具体文件和位置，点一下右侧就显示原文，对不对你自己一眼就能核对。
 
-![LKOS 分析模式：带出处的回答](/img/lkos/lkos-answer.jpg)
-<small class="img-hint">分析模式：问一个问题，回答里每条都标了出处，右侧是对应的原文（截图用的是虚构的演示资料）</small>
+![LKOS 分析模式：带出处的回答](/img/lkos/lkos-answer.jpg){: .screenshot width="652" height="468"}
+<small class="img-hint">分析模式：问一个问题，回答里每条都标了出处（截图用的是虚构的演示资料）</small>
+
+![点开出处，看到的原文](/img/lkos/lkos-source.jpg){: width="316" height="397"}
+<small class="img-hint">点回答里的 [1]，右侧显示这一段原文和它在文件里的位置，可以直接打开原文件</small>
 
 ## 它是怎么工作的
 
-![LKOS 工作流程](/img/lkos/lkos-flow.svg)
+![LKOS 工作流程](/img/lkos/lkos-flow.svg){: width="640" height="700"}
 
 - **建索引**：把文档切成小段，同时建“按意思找”的向量索引（bge-m3 模型）和“按原文找”的关键词索引。中文、英文、法文都支持。
 - **检索**：提问时两种方式一起找，合并排序，挑出最相关的几段。
@@ -49,7 +52,7 @@ tags:
 
 ## 四种用法
 
-![LKOS 的四种方式](/img/lkos/lkos-modes.jpg)
+![LKOS 的四种方式](/img/lkos/lkos-modes.jpg){: .screenshot width="640" height="400"}
 <small class="img-hint">输入框左下角切换方式</small>
 
 | 方式 | 适合什么 | 用不用模型 |
@@ -61,8 +64,8 @@ tags:
 
 关键词检索特别适合“我记得哪儿写过这个词”的场景，不用等模型，直接按文件列出每一处：
 
-![LKOS 关键词检索](/img/lkos/lkos-keyword.jpg)
-<small class="img-hint">关键词检索：搜“等保三级”，三个文件里各找到一处，右侧显示原文并高亮</small>
+![LKOS 关键词检索](/img/lkos/lkos-keyword.jpg){: .screenshot width="652" height="604"}
+<small class="img-hint">关键词检索：搜“等保三级”，三个文件里各找到一处，按文件列出位置并高亮</small>
 
 ## 能读哪些资料
 
@@ -72,7 +75,7 @@ tags:
 
 不确定自己的资料能不能用？资料库里有个 **“资料体检”**：只看文件名和大小，告诉你哪些能索引、哪些需要另存为（比如老版 .ppt、WPS、Pages）、哪些还在 iCloud 里没下载到本机。
 
-![LKOS 资料库](/img/lkos/lkos-library.jpg)
+![LKOS 资料库](/img/lkos/lkos-library.jpg){: .screenshot width="652" height="370"}
 <small class="img-hint">资料库：每个文件夹单独设置更新周期、排除规则、是否允许发给在线模型；点标签就只在这些文件里提问</small>
 
 ## 其他好用的细节

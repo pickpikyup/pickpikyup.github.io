@@ -30,34 +30,21 @@
 // responsive tables
 $(document).ready(function() {
     var $tables = $(".post-container table").not(".table-responsive table");
-    $tables.addClass("table").wrap("<div class='table-responsive'></div>");
+    $tables.addClass("table").wrap("<div class='table-wrap'><div class='table-responsive'></div></div>");
 
-    // tell the reader a table can be swiped sideways (only when it overflows)
-    // (off-screen tables are not laid out because of `content-visibility: auto`,
-    //  so each one is measured when it comes near the viewport)
-    function checkOverflow(el) {
-        var wide = el.scrollWidth > el.clientWidth + 2,
-            $prev = $(el).prev(".table-scroll-hint");
-        if (wide && !$prev.length) {
-            $(el).before("<small class='table-scroll-hint'>← 左右滑动查看完整表格 →</small>");
-        } else if (!wide && $prev.length) {
-            $prev.remove();
-        }
+    // tell the reader a table can be swiped sideways (only when it overflows).
+    // The hint sits in space the wrapper always reserves, so toggling it never moves the page.
+    function markScrollable() {
+        $(".post-container .table-responsive").each(function() {
+            $(this.parentNode).toggleClass("is-wide", this.scrollWidth > this.clientWidth + 2);
+        });
     }
-    var $wrappers = $(".post-container .table-responsive");
-    if ($wrappers.length && "IntersectionObserver" in window) {
-        var io = new IntersectionObserver(function(entries) {
-            entries.forEach(function(e) {
-                if (e.isIntersecting) checkOverflow(e.target);
-            });
-        }, { rootMargin: "300px 0px" });
-        $wrappers.each(function() { io.observe(this); });
+    if ($tables.length) {
+        markScrollable();
         var resizeTimer;
         $(window).on("resize orientationchange", function() {
             clearTimeout(resizeTimer);
-            resizeTimer = setTimeout(function() {
-                $wrappers.each(function() { io.unobserve(this); io.observe(this); });
-            }, 200);
+            resizeTimer = setTimeout(markScrollable, 200);
         });
     }
 });
