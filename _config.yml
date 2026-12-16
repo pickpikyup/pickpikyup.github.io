@@ -3,15 +3,15 @@ title: X Blog
 SEOTitle: X师傅的博客 | X Blog
 header-img: img/header-post.jpg
 email: xuanqi_huang@yeah.net
-description: "技术出身的ICT销售 · 大客户经理 · 数据科学 · 电信 · 健身 | X Blog"
-keyword: "Mr.X, X Blog, X师傅, ICT, 销售, 大客户经理, 数据科学, 深度学习, AI, 电信, 5G, python"
+description: "技术出身的大客户经理 · 冲锋在一线 · 数据科学 · 电信 · 健身 | X Blog"
+keyword: "Mr.X, X Blog, X师傅, 销售, 大客户经理, 数据科学, 深度学习, AI, 电信, 5G, python"
 url: "http://pickpikyup.github.io"          # your host, for absolute URL
 baseurl: ""      # for example, '/blog' if your blog hosted on 'host/blog'
 github_repo: "https://github.com/pickpikyup/pickpikyup.github.io.git" # you code repository
 
 # Sidebar settings
 sidebar: true                           # whether or not using Sidebar.
-sidebar-about-description: "大客户经理 · 技术出身的ICT销售"
+sidebar-about-description: "技术出身的大客户经理 · 冲锋在一线"
 sidebar-avatar: /img/avatar-xavier.jpg      # use absolute URL, seeing it's used in both `/` and `/about/`
 
 
