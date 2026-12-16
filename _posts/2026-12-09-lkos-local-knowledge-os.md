@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "LKOS：把电脑里的资料，变成一个会标出处的 AI 助手"
+title: "脑搭子 BrainBuddy：把电脑里的资料，变成一个会标出处的 AI 助手"
 subtitle: "本地运行、默认不联网、每句回答都能点开原文核对｜开源免费"
 date: 2026-12-09
 author: "X师傅"
@@ -14,7 +14,9 @@ tags:
   - 开源
 ---
 
-> 一句话介绍：**LKOS（Local Knowledge OS）** 是我做的一个 Mac 本地知识库。把文件夹拖进去，它在你自己的电脑上建好索引，然后你就可以用大白话提问。每个回答都标好出处：**哪个文件、第几页、哪张幻灯片、哪一行**，点一下就能看到原文。
+> 2026-12-16 更新：项目改名为 **脑搭子（BrainBuddy）**（原名 LKOS / Local Knowledge OS），界面支持中文和 English（设置 → 界面语言）。文中截图是改名前截的。
+
+> 一句话介绍：**脑搭子（BrainBuddy）** 是我做的一个 Mac 本地知识库。把文件夹拖进去，它在你自己的电脑上建好索引，然后你就可以用大白话提问。每个回答都标好出处：**哪个文件、第几页、哪张幻灯片、哪一行**，点一下就能看到原文。
 >
 > 开源地址：**<https://github.com/pickpikyup/lkos>**（MIT 协议，免费）
 
@@ -30,12 +32,12 @@ tags:
 
 访达的搜索只认文件名；把文件丢给在线 AI 又有两个顾虑：**一是客户资料不想上传，二是 AI 一本正经地编，你不知道它哪句话是真的。**
 
-所以 LKOS 就两条原则：
+所以脑搭子就两条原则：
 
 1. **资料不出电脑**：索引、检索、回答默认都在本机完成，用的是本机的 Qwen3 4B 模型（通过 Ollama 运行），断网也能用。
 2. **每句话都有出处**：回答里的 [1]、[2] 对应具体文件和位置，点一下右侧就显示原文，对不对你自己一眼就能核对。
 
-![LKOS 分析模式：带出处的回答](/img/lkos/lkos-answer.jpg){: .screenshot width="652" height="468"}
+![脑搭子分析模式：带出处的回答](/img/lkos/lkos-answer.jpg){: .screenshot width="652" height="468"}
 <small class="img-hint">分析模式：问一个问题，回答里每条都标了出处（截图用的是虚构的演示资料）</small>
 
 ![点开出处，看到的原文](/img/lkos/lkos-source.jpg){: width="316" height="397"}
@@ -43,7 +45,7 @@ tags:
 
 ## 它是怎么工作的
 
-![LKOS 工作流程](/img/lkos/lkos-flow.svg){: width="640" height="700"}
+![脑搭子工作流程](/img/lkos/lkos-flow.svg){: width="640" height="700"}
 
 - **建索引**：把文档切成小段，同时建“按意思找”的向量索引（bge-m3 模型）和“按原文找”的关键词索引。中文、英文、法文都支持。
 - **检索**：提问时两种方式一起找，合并排序，挑出最相关的几段。
@@ -52,7 +54,7 @@ tags:
 
 ## 四种用法
 
-![LKOS 的四种方式](/img/lkos/lkos-modes.jpg){: .screenshot width="640" height="400"}
+![脑搭子的四种方式](/img/lkos/lkos-modes.jpg){: .screenshot width="640" height="400"}
 <small class="img-hint">输入框左下角切换方式</small>
 
 | 方式 | 适合什么 | 用不用模型 |
@@ -64,7 +66,7 @@ tags:
 
 关键词检索特别适合“我记得哪儿写过这个词”的场景，不用等模型，直接按文件列出每一处：
 
-![LKOS 关键词检索](/img/lkos/lkos-keyword.jpg){: .screenshot width="652" height="604"}
+![脑搭子关键词检索](/img/lkos/lkos-keyword.jpg){: .screenshot width="652" height="604"}
 <small class="img-hint">关键词检索：搜“等保三级”，三个文件里各找到一处，按文件列出位置并高亮</small>
 
 ## 能读哪些资料
@@ -75,7 +77,7 @@ tags:
 
 不确定自己的资料能不能用？资料库里有个 **“资料体检”**：只看文件名和大小，告诉你哪些能索引、哪些需要另存为（比如老版 .ppt、WPS、Pages）、哪些还在 iCloud 里没下载到本机。
 
-![LKOS 资料库](/img/lkos/lkos-library.jpg){: .screenshot width="652" height="370"}
+![脑搭子资料库](/img/lkos/lkos-library.jpg){: .screenshot width="652" height="370"}
 <small class="img-hint">资料库：每个文件夹单独设置更新周期、排除规则、是否允许发给在线模型；点标签就只在这些文件里提问</small>
 
 ## 其他好用的细节
@@ -83,7 +85,7 @@ tags:
 - **追问和分支**：回答完直接接着问；想换个方向，点“分支”从某一轮另开一个对话。
 - **限定范围**：只在某个文件夹、某种文件类型、某个标签，或者最近修改的文件里找；出处卡片里点“只问这份文件”。
 - **自动标签**：空闲时给每份文件生成几个主题标签，也可以手动加删。
-- **文件夹改名、挪位置不用重建索引**：LKOS 会自己认出来，以前对话里的出处也照样能打开。
+- **文件夹改名、挪位置不用重建索引**：脑搭子会自己认出来，以前对话里的出处也照样能打开。
 - **可选在线模型**：本机模型不够用时，可以接 Claude、OpenAI、DeepSeek、通义千问、Kimi、智谱、Gemini 等，或者任何 OpenAI 兼容接口。检索仍在本机；**只发送检索到的片段，发送前列出来让你确认**，不想外发的文件夹可以设成永不发送，每次发送都记日志。
 - **快捷键**：⌘N 新对话，⌘↩ 发送，Esc 停止生成，⌘1–⌘9 切换出处。
 
@@ -96,7 +98,7 @@ tags:
 - **[Ollama](https://ollama.com/download)**：运行本机模型的工具，下载安装即可
 - **uv**（装 Python 环境用）：终端里运行 `brew install uv`（没有 Homebrew 的话先去 [brew.sh](https://brew.sh) 装一下）
 
-### 第一步：下载 LKOS
+### 第一步：下载脑搭子
 
 打开“终端”，运行：
 
@@ -128,9 +130,9 @@ source/scripts/ollama_tune.sh
 
 ### 第三步：打开使用
 
-双击项目文件夹里的 **`LKOS.app`**。第一次打开会自动安装窗口组件（约一分钟，需要联网），并顺带打开 Ollama。
+双击项目文件夹里的 **`BrainBuddy.app`**（中文系统的访达里显示为“脑搭子”）。第一次打开会自动安装窗口组件（约一分钟，需要联网），并顺带打开 Ollama。
 
-如果是用 ZIP 下载的，macOS 可能提示“无法验证开发者”：**右键点 `LKOS.app` → 打开**，确认一次即可。
+如果是用 ZIP 下载的，macOS 可能提示“无法验证开发者”：**右键点 `BrainBuddy.app` → 打开**，确认一次即可。
 
 然后：
 
@@ -153,7 +155,7 @@ source/scripts/ollama_tune.sh
 
 ## 最后
 
-LKOS 是我自己天天在用的工具，开源出来，希望对同样被资料淹没的你有用。
+脑搭子是我自己天天在用的工具，开源出来，希望对同样被资料淹没的你有用。
 
 - 项目地址：**<https://github.com/pickpikyup/lkos>**
 - 觉得有用，欢迎点个 ⭐ Star；
