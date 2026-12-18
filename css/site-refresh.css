@@ -265,3 +265,19 @@ blockquote,
     font-size: 13px;
     color: var(--brand);
 }
+
+/* The theme sets `article { overflow-x: hidden }`, which silently turns
+   overflow-y into `auto`: the full-width <article> becomes its own scroll box.
+   The FEATURED TAGS margins stick out 5px below it, so it can scroll 5px, and
+   trackpad gestures (especially after a change of direction) get locked onto
+   that box instead of the page, which feels like the page is stuck.
+   `clip` hides sideways overflow without creating a scroll container. */
+article {
+    overflow-x: clip;
+}
+/* browsers without `clip` (iOS 15 and older) keep the theme's original rule */
+@supports not (overflow-x: clip) {
+    article {
+        overflow-x: hidden;
+    }
+}
