@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global AI 周报 · 2026-12-07 ~ 12-13</title>
+<style>
+  :root{
+    --bg:#0e1117; --card:#161b26; --card2:#1c2230; --fg:#e6e9ef;
+    --muted:#9aa3b2; --line:#2a3348; --accent:#5b8cff;
+    --r1:#7ee787; --r2:#ffa657; --r3:#a5b4fc; --r4:#f0c674; --r5:#79c0ff; --r6:#f778ba;
+    --nav:#0b0e14;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;}
+  .wrap{max-width:820px;margin:0 auto;padding:18px 16px 60px;}
+  /* fixed nav */
+  .topnav{position:sticky;top:0;z-index:50;background:var(--nav);border-bottom:1px solid var(--line);padding:10px 0;}
+  .topnav .wrap{max-width:820px;margin:0 auto;padding:6px 16px;display:flex;gap:10px;flex-wrap:wrap;}
+  .topnav a{color:var(--accent);text-decoration:none;font-size:14px;font-weight:600;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);}
+  .topnav a:hover{background:var(--card2);}
+  h1{font-size:26px;margin:26px 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:22px;}
+  .sec{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0;}
+  h2{font-size:19px;margin:2px 0 14px;color:#fff;}
+  h3{font-size:16px;margin:18px 0 8px;color:var(--accent);}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;}
+  .stat{flex:1 1 100px;background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-align:center;}
+  .stat b{display:block;font-size:22px;color:var(--accent);}
+  .stat span{font-size:12px;color:var(--muted);}
+  .tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;margin-right:6px;}
+  .reveal{font-size:12px;color:var(--muted);}
+  ul{margin:6px 0 6px 0;padding-left:20px;}
+  li{margin:6px 0;}
+  .item{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0;background:var(--card2);}
+  .quad{font-size:13px;line-height:1.9;}
+  .quad .meta{color:var(--muted);}
+  .quad a{color:var(--accent);word-break:break-all;}
+  .impact{font-size:13px;color:var(--muted);margin-top:6px;}
+  .impact b{color:var(--fg);}
+  .src{font-size:12px;color:var(--muted);}
+  .R1{color:var(--r1);font-weight:700;} .R2{color:var(--r2);font-weight:700;}
+  .R3{color:var(--r3);font-weight:700;} .R4{color:var(--r4);font-weight:700;}
+  .R5{color:var(--r5);font-weight:700;} .R6{color:var(--r6);font-weight:700;}
+  .Ltag{color:var(--accent);}
+  .foo{color:var(--muted);font-size:12px;margin-top:30px;border-top:1px solid var(--line);padding-top:14px;}
+  .impact a{color:#7cc0ff}
+</style>
+<body>
+
+<div class="topnav"><div class="wrap">
+  <a href="https://pickpikyup.github.io/ai-weekly/">← 返回 AI 周报归档</a>
+  <a href="https://pickpikyup.github.io/">← 返回博客首页</a>
+</div></div>
+
+<div class="wrap">
+
+<h1>Global AI 产业周报</h1>
+<div class="sub">2026-12-07（周一）— 2026-12-13（周日） · 研究型 AI 产业分析 · 仅收录最近 7 天公开信息 · 共 18 条</div>
+
+<div class="sec">
+<h2>一、Executive Summary</h2>
+
+<div class="stats">
+  <div class="stat"><b>18</b><span>条新闻</span></div>
+  <div class="stat"><b>6</b><span>大区域</span></div>
+  <div class="stat"><b>4</b><span>条国内大厂动态</span></div>
+  <div class="stat"><b>9/3/6</b><span>可靠度 高/中高/中</span></div>
+</div>
+
+<h3>Top 3 信号</h3>
+<ol>
+  <li><b>国产算力与大模型同周「上台阶」：</b>华为称 2026 年昇腾发货量突破百万；DeepSeek 在昇腾开源软件大会上披露，其线上环境用昇腾 950DT 承接 DeepSeek-V4.1-Flash 的大规模流量；另据路透，DeepSeek 寻求约 2,500 亿美元估值在科创板 IPO（公司未回应）。</li>
+  <li><b>前沿模型走向「长时程 + 原生多模态」，安全门槛同步抬高：</b>OpenAI 的 GPT-6.3 Astra 推出可连续工作数小时乃至超过一天的 persistent mode，并原生理解音视频；Google 的 Gemini agent 全球上线，允许企业混用 Claude 模型；Anthropic 则把下一代模型预训练推迟到至少 1 月，并禁止用 Claude 研究破解密码学。</li>
+  <li><b>AI 基建：需求强，但成本、资金、电力同时收紧：</b>Broadcom 本季 AI 半导体收入同比 +245%；据报三星四季度 DRAM 合同价环比上调约 20%；英国 Nscale 因融资未落实暂停为 Anthropic 建设的园区；据韩媒，微软因电网接入受阻考虑把釜山扩建转投日本。</li>
+</ol>
+
+<h3>风险雷达</h3>
+<ul>
+  <li><b>Nvidia 合规与治理：</b>10-Q 披露财务报告内控存在「重大缺陷」，并称涉及一家台湾客户的受控产品交付可能招致「合理可能且可能重大」的罚款。调查范围以公司文件为准，本刊不作推断。</li>
+  <li><b>成本上行：</b>据 ETNews 引述业内消息，三星连续第四个季度上调 DRAM 价格，HBM 与服务器 DRAM 涨幅居前。三星未披露合同价。</li>
+  <li><b>资金与电力约束：</b>Nscale 停工说明大客户合同不等于已融资的工程；釜山一事说明电网接入正成为数据中心选址的硬约束。</li>
+  <li><b>单一来源事项：</b>可灵 4.5 内测、DeepSeek IPO、可灵港股上市传闻、微软釜山转投日本，均为未经公司确认的报道，二次传播请勿当作既成事实。</li>
+</ul>
+
+<h3>互联网大厂动向（4 条 · 快手/可灵优先）</h3>
+<ul>
+  <li><b>【快手/可灵】</b>据《科创板日报》12-11 报道，可灵 AI 4.5 preview 已启动超前内测，支持 45 秒画面直出（<b>快手官方未公开确认</b>）。</li>
+  <li><b>【快手/可灵】</b>可灵运营主体由有限公司变更为股份有限公司（未上市）。业内认为这通常意味着在搭建上市主体；港股上市传闻未获快手或可灵确认。</li>
+  <li><b>【阿里】</b>12-09 吴泳铭发全员信，在 ATH 下成立企业 AI 事业部，整合千问办公/钉钉、Qoder、瓴羊，由陈宇森统筹。</li>
+  <li><b>【字节跳动】</b>12-08 组织调整：CEO 梁汝波兼任 Seed Model 部门负责人。</li>
+</ul>
+</div>
+
+<!-- ════ R1 中国 ════ -->
+<div class="sec"><h2>二、R1 中国</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>【快手】可灵 AI 4.5 preview 据报启动超前内测，支持 45 秒画面直出（快手官方未确认）</b><br>
+    <span class="meta">链接：</span><a href="https://finance.sina.cn/2026-12-11/detail-inkcufxm4958552.d.html">科创板日报独家 · 新浪财经转载（12-11）</a>
+  </div>
+  <div class="impact"><b>影响：</b>据报道，内测创作者反馈新模型在大动作、角色与空间理解上有提升，报道称新模型「或将于近期正式上线」，未给出日期。同周阿里发布的 <a href="https://ai.cnmo.com/news/824074.html">HappyWan</a>（12-08）也支持单次直出 45 秒，单次生成时长正成为视频模型的直接竞争指标，长视频推理负载随之上升（推断，置信度中）。<b>来源：</b>《科创板日报》（①媒体）<b>可靠度：中 · 待证实</b>（单一媒体独家，依据为匿名内测创作者反馈，快手/可灵未公开回应）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>【快手】可灵运营主体完成股改，由有限公司变更为股份有限公司（未上市）</b><br>
+    <span class="meta">链接：</span><a href="https://www.163.com/dy/article/LDTBKRCG0511CPVM.html">网易（12-11）</a>
+  </div>
+  <div class="impact"><b>影响：</b>「北京可灵智能科技有限公司」近日更名为「北京可灵智能科技股份有限公司」。业内人士称，股改通常意味着企业正在完善上市主体架构。融资协议约定 2031-10-30 前完成 IPO，否则投资方可要求按 8% 单利回购。另有未经证实的报道称已选定中金、高盛、瑞银承销港股 IPO，最早 2027 年上市，快手与可灵均未确认。<b>来源：</b>网易（转述工商变更信息，①媒体）<b>可靠度：中高</b>（工商变更可查；上市安排为传闻，未采信）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L4 应用与商业化</span> →
+    <b>【阿里】吴泳铭全员信：在 ATH 下成立企业 AI 事业部，整合千问办公/钉钉、Qoder、瓴羊</b><br>
+    <span class="meta">链接：</span><a href="https://www.donews.com/news/detail/1/6795185.html">DoNews · 全员信原文（12-09）</a>
+  </div>
+  <div class="impact"><b>影响：</b>由陈宇森统筹，丁宇（叔同）、朋新宇（小芃）向其汇报。阿里给出的理由是：大模型在 Coding 和 Agent 上的突破，让独立软件的边界加速消融。企业办公、AI 编程、数据智能被收进同一个 to B 入口，企业级 Agent 平台正成为云厂商的新战场。<b>来源：</b>DoNews 刊发全员信原文 / 科创板日报 / 第一财经（①媒体）<b>可靠度：高</b>（全员信原文公开，多家媒体一致）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>【字节跳动】组织调整：CEO 梁汝波兼任 Seed Model 大模型部门负责人</b><br>
+    <span class="meta">链接：</span><a href="https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmqtf3042332.shtml">新浪科技（12-08）</a>
+  </div>
+  <div class="impact"><b>影响：</b>抖音、TikTok、头条、番茄小说、红果短剧的产品战略、研发、算法团队整合为公司级职能，分别由支颖、梁宇明、刘作涛负责（研发线向洪定坤汇报，算法线向梁汝波汇报）。吴永辉、项亮、时光、朱文佳向梁汝波汇报，谭待领导的「创造力服务平台」也改为向其汇报（虚线汇报张利东、周受资）。大模型从业务线之一变成公司主干。<b>来源：</b>新浪科技 / IT之家 / 第一财经（①媒体，字节官宣口径）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L1 算力</span> →
+    <b>华为徐直军：2026 年昇腾发货量突破百万，未来 5 年有望 10 倍增长</b><br>
+    <span class="meta">链接：</span><a href="https://finance.ifeng.com/c/8ynFf9vcDAC">凤凰网财经（12-12）</a>
+  </div>
+  <div class="impact"><b>影响：</b>华为轮值董事长在「2026 全球核心供应伙伴大会」上说，昇腾将以「几乎一年一代、算力翻倍」的节奏演进；同时承认未来几年的主要短板是「供应不足」。注意三点：「突破百万」原文未注明单位，华为也未披露具体型号与统计口径；「超过万亿元」指的是全年「经营规模」，不是已披露的营收；两者都是预期，不是财报数据。<b>来源：</b>凤凰网财经 / 新浪科技，转述华为高管讲话（①媒体）<b>可靠度：中高</b>（高管公开讲话，暂未见华为书面公告）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L1 算力</span> →
+    <b>昇腾开源软件大会：DeepSeek 称线上用昇腾 950DT 承接 V4.1-Flash 大规模流量</b><br>
+    <span class="meta">链接：</span><a href="https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkeahen4046139.shtml">新浪财经（大会 12-12 举行）</a>
+  </div>
+  <div class="impact"><b>影响：</b>DeepSeek 于 12-01（本期统计周期之前）开源了面向昇腾的生产级推理代码 DeepInfer；本周大会上它披露，线上环境已用昇腾 950DT 承接 DeepSeek-V4.1-Flash 的大规模用户流量。据华为方面公布的数据，昇腾已支撑超过 40 个头部模型原生预训练，该数字未经独立核验。国产芯片从「能跑」走向承接生产流量，软件栈成熟度是能否规模复制的关键（推断，置信度中）。<b>来源：</b>新浪财经 / 每日经济新闻（①媒体）<b>可靠度：中</b>（厂商自披露数据）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>据路透：DeepSeek 寻求约 2,500 亿美元估值在科创板 IPO（公司未回应）</b><br>
+    <span class="meta">链接：</span><a href="https://businessday.co.za/world/international-companies/2026-12-10-deepseek-said-to-seek-250bn-valuation-for-ipo-in-february">Reuters（经 BusinessDay 转载，12-10）</a>
+  </div>
+  <div class="impact"><b>影响：</b>据两名知情人士，DeepSeek 计划在 2027-02-06 前递交申请，预计 2027 年中前后在上交所科创板上市；报道明确说，时间表与估值「尚未最终确定、仍可能变化」。如果成行，这将是国产大模型公司首次以如此估值进入 A 股（推断，置信度中低）。<b>来源：</b>路透（①媒体）<b>可靠度：中</b>（一手通讯社，但为匿名信源；DeepSeek 未回应置评请求）。</div>
+</div>
+</div>
+
+<!-- ════ R2 美国 ════ -->
+<div class="sec"><h2>三、R2 美国</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>OpenAI 发布 GPT-6.3 Astra：persistent mode 可连续工作数小时乃至超过一天，原生理解音视频，价格不变</b><br>
+    <span class="meta">链接：</span><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI 官方（12-11）</a>
+  </div>
+  <div class="impact"><b>影响：</b>persistent mode 上线 Codex 与 Responses API，在 API 中为 beta 功能，单个请求最长可运行 24 小时。模型直接以 token 处理声音与视频，不再依赖转录文本或抽帧。开发者价格与 GPT-6.2 Astra 相同（每百万 token 输入 8 美元、输出 40 美元）。OpenAI 公布 Terminal-Bench 4.1 得分 67.3%，同表中 Claude Fable 5.2 为 65.8%；网络安全风险评级仍为其框架中的 Critical。长时程 Agent 与原生多模态都会显著拉长单次推理的时长和上下文（推断，置信度中）。<b>来源：</b>OpenAI 官方 + 多家科技媒体（官方 + ①媒体）<b>可靠度：高</b>（基准数据为厂商自报）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>Nvidia 提交延迟的 10-Q：披露内控「重大缺陷」，台湾交付审查或招致「可能重大」的罚款</b><br>
+    <span class="meta">链接：</span><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm">SEC EDGAR · NVIDIA 10-Q（12-09 提交）</a>
+  </div>
+  <div class="impact"><b>影响：</b>据公司文件，Nvidia 发现财务报告内部控制存在重大缺陷，但无需重述以往财报。公司正在审查涉及一家台湾客户的受控产品交付，如有违规将自行报告，相关罚款「合理可能且可能重大」，目前无法估计损失范围。文件同时披露多个政府部门的调查。据路透，黄仁勋复职时同意年薪降至 1 美元，并放弃到 2028 财年为止的现金奖金。另据 247wallst 统计，截至 12-11 的近一周股价跌 16.27%（文章未注明起止日期）。个人相关事项，本刊仅转述文件与媒体口径，不作评论。<b>来源：</b>SEC 10-Q（官方一手）+ 路透 / 247wallst（①媒体）<b>可靠度：高</b>（以文件原文为准）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L4 应用与商业化</span> →
+    <b>Google 将 Gemini agent 推向全球并接入 Workspace，管理员可选配 Claude 模型</b><br>
+    <span class="meta">链接：</span><a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Google 官方博客（12-09）</a>
+  </div>
+  <div class="impact"><b>影响：</b>Gemini agent 在网页与移动端全球开放，直接进入 Workspace，包括 Gmail 的 AI Inbox；无需写代码的专用协作 agent「minis」进入预览。管理员即日起可选用 Claude Opus 5.5 与 Sonnet 5.5，OpenAI 模型计划「下周」以预览形式接入。企业 Agent 平台进入「多模型混用」阶段，与阿里企业 AI 事业部同周出现。<b>来源：</b>Google 官方（官方一手）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L6 安全治理</span> →
+    <b>Anthropic 上调风险评级、推迟下一代模型预训练，并禁止用 Claude 研究破解密码学</b><br>
+    <span class="meta">链接：</span><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic 官方 · 风险报告更新（12-10）</a>
+  </div>
+  <div class="impact"><b>影响：</b>自动化 AI 研发风险由「低」调为「不确定」，错位（misalignment）风险由「很低」调为「低」。下一代前沿模型预训练推迟到至少 1 月，若安全与对齐进展不达标还可能延长。此前 12-08，Anthropic 已<a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">修订使用政策</a>，禁止用 Claude 开发破解广泛使用的密码学的新方法，对全部客户生效。背景是 12-05 Anthropic 与 OpenAI 的联合声明：双方未发布的模型各自发现了部分互联网密码学的弱点。<b>来源：</b>Anthropic 官方 + 多家媒体（官方 + ①媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L1 算力</span> →
+    <b>Broadcom FY26 Q4：AI 半导体收入 223 亿美元、同比 +245%，下季指引 260 亿美元</b><br>
+    <span class="meta">链接：</span><a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026">Broadcom 投资者关系 · 财报新闻稿（12-09）</a>
+  </div>
+  <div class="impact"><b>影响：</b>截至 2026-11-01 的季度总收入 354 亿美元、同比 +97%；FY27 Q1 收入指引约 387 亿美元，其中 AI 半导体约 260 亿美元。据 SiliconANGLE 报道，管理层在电话会上把 FY27 AI 收入指引由 1,150 亿美元上调到 1,250 亿美元（新闻稿未载）。定制加速器（XPU）持续放量，云厂自研芯片在分走 GPU 份额。<b>来源：</b>Broadcom 新闻稿（官方一手）<b>可靠度：高</b>。</div>
+</div>
+</div>
+
+<!-- ════ R3 欧洲 ════ -->
+<div class="sec"><h2>四、R3 欧洲</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R3">R3 欧洲</span> → <span class="Ltag">L6 安全治理</span> →
+    <b>欧盟委员会发起 1,500 万欧元 AI 网络安全 Grand Challenge，Mistral AI 参与组织</b><br>
+    <span class="meta">链接：</span><a href="https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity">欧盟委员会官方（12-11）</a>
+  </div>
+  <div class="impact"><b>影响：</b>资金来自「数字欧洲计划」网络安全工作计划，聚焦 AI 辅助漏洞修复，奖励有可信落地与产业化路径的方案。由 Mistral AI、奥地利理工学院（AIT）、瑞典皇家理工学院（KTH）组织，ECCC、ENISA、JRC 支持技术规范。与本周美国实验室收紧密码学用途形成呼应：攻防两端都在把 AI 用到网络安全上。<b>来源：</b>欧盟委员会（官方一手）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R3">R3 欧洲</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>英国新云厂商 Nscale 暂停为 Anthropic 建设的西弗吉尼亚园区，称在处理项目融资</b><br>
+    <span class="meta">链接：</span><a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/">TechCrunch（12-10）</a>
+  </div>
+  <div class="impact"><b>影响：</b>Nscale 称工作「因处理项目融资而暂时暂停」，希望明年第一季度完成新一轮融资。Monarch 园区规划 8GW，首期 1.38GW，其中约三分之一原定供给 Anthropic；Anthropic 此前表示将在此最多花费 450 亿美元使用 Nvidia 芯片。据 Bloomberg 报道，Nscale 同期放弃了 16.5 亿美元收购 Anyscale 的交易。公司是英国的、园区在美国，归入欧洲区是因为这是欧洲 neocloud 的融资问题。<b>来源：</b>TechCrunch / Bloomberg / Sifted（①媒体）<b>可靠度：高</b>（公司声明 + 多家媒体一致；「考虑出售园区」仅见 FT 单源，未采信）。</div>
+</div>
+</div>
+
+<!-- ════ R4 亚太 ════ -->
+<div class="sec"><h2>五、R4 亚太</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R4">R4 亚太</span> → <span class="Ltag">L1 算力</span> →
+    <b>据韩媒：三星四季度 DRAM 价格环比上调约 20%，HBM 与服务器 DRAM 领涨</b><br>
+    <span class="meta">链接：</span><a href="https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/">TrendForce（引 ETNews，12-08）</a>
+  </div>
+  <div class="impact"><b>影响：</b>据 ETNews 引述业内消息，三星连续第四个季度上调 DRAM 价格，主要产品涨幅在 15% 到 20% 以上。AI 服务器 BOM 成本继续上行，对所有算力采购方都是成本压力，对存储厂商则是利润弹性。<b>来源：</b>TrendForce / ETNews（垂直媒体）<b>可靠度：中</b>（业内消息源，三星未披露合同价）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R4">R4 亚太</span> → <span class="Ltag">L0 能源</span> →
+    <b>据韩媒：微软因电网接入受阻，考虑放弃釜山 AI 数据中心扩建、转投日本</b><br>
+    <span class="meta">链接：</span><a href="https://www.kedglobal.com/us/tech,-media-telecom/newsView/ked202612130004">KED Global（12-13）</a>
+  </div>
+  <div class="impact"><b>影响：</b>电网接入正在成为 AI 数据中心选址的硬约束，韩国「东北亚 AI 枢纽」的定位因此受挑战。报道未披露扩建规模，也未见微软正式回应。<b>来源：</b>KED Global（韩国经济日报英文版，区域媒体）<b>可靠度：中 · 待证实</b>（单一媒体报道）。</div>
+</div>
+</div>
+
+<!-- ════ R5 中东 ════ -->
+<div class="sec"><h2>六、R5 中东</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R5">R5 中东</span> → <span class="Ltag">L1 算力</span> →
+    <b>AWS 高管：阿联酋数据中心计划不变，2032 年前投入 200 亿迪拉姆（约 54.5 亿美元）</b><br>
+    <span class="meta">链接：</span><a href="https://www.khaleejtimes.com/uae/amazon-executive-uae-data-centre-regional-conflict">Khaleej Times（AFP，12-12）</a>
+  </div>
+  <div class="impact"><b>影响：</b>AWS 中东、北非与土耳其区董事总经理 Madhavi Reddy 在 GITEX 表示，尽管今年 3 月有数据中心在伊朗的袭击中受损，扩张计划「没有任何改变」，投入包括新建数据中心；她同时说，危机管理、数据主权与数据恢复已成为「非常大的话题」。同周，G42 旗下 Khazna 的阿联酋-美国 AI 园区首批 <a href="https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/">200MW 完工进入调试</a>。<b>来源：</b>AFP（经 Khaleej Times 刊发，①媒体）<b>可靠度：高</b>（高管受访原话，多家媒体转载）。</div>
+</div>
+</div>
+
+<!-- ════ R6 非洲 ════ -->
+<div class="sec"><h2>七、R6 非洲</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R6">R6 非洲</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>东非共同体（EAC）发布区域数字化转型与 AI 战略</b><br>
+    <span class="meta">链接：</span><a href="https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade">The Standard（肯尼亚，12-07）</a>
+  </div>
+  <div class="impact"><b>影响：</b>12-07 在达累斯萨拉姆「东非数字领袖论坛」发布，覆盖 8 个成员国。据 TechTrendsKE 与 Innovation Village，战略期为 2026–2031，并有 2,800 万欧元欧盟项目支持；坦桑尼亚同场展示了本土斯瓦希里语模型 Jamii LLM。非洲 AI 进入区域政策协同阶段，但算力与资金仍主要依赖外部。<b>来源：</b>The Standard / TechAfrica News / TechTrendsKE（区域媒体）<b>可靠度：中高</b>（发布事实多家区域媒体一致；期限与金额未见于 The Standard 原文）。</div>
+</div>
+</div>
+
+<!-- ════ 底部 ════ -->
+<div class="sec">
+<h2>八、本周三大趋势</h2>
+<ol>
+  <li><b>视频生成进入「45 秒一次成片」竞争：</b>阿里 HappyWan 已发布 45 秒单次直出，可灵 4.5 据报在内测同一档位；单次生成时长成为视频模型的直接竞争指标。</li>
+  <li><b>企业 Agent 进入「组织 + 平台」重构：</b>阿里把 to B 软件并进企业 AI 事业部，Google 把可混用多家模型的 Gemini agent 推进 Workspace，GPT-6.3 Astra 让单个任务可以连续跑一天。</li>
+  <li><b>算力扩张的约束从「芯片」扩展到「钱、电、内存、合规」：</b>Broadcom 与昇腾显示需求仍强；Nscale 停工、釜山电网受阻、DRAM 涨价和 Nvidia 合规风险，说明供给端的约束正在增多。</li>
+</ol>
+
+<h3>对算力 / 云厂商意义（推断，置信度中）</h3>
+<ul>
+  <li><b>推理负载结构在变：</b>45 秒视频直出、长时程 Agent、原生音视频理解，都指向更长的单次推理与更大的上下文。显存容量与带宽、decode 阶段的持续吞吐会比峰值算力更关键。依据为本期 3 条模型发布信息。</li>
+  <li><b>国产算力进入生产负载验证期：</b>昇腾发货自称破百万，DeepSeek 用国产卡承接线上流量。客户评估国产卡的重点，会从「能不能跑」转向「软件栈成熟度与交付确定性」。依据为本期 2 条昇腾相关信息，均为厂商自披露。</li>
+  <li><b>成本与选址：</b>内存涨价会推高服务器 BOM，电网接入会左右数据中心落在哪里。评估算力租赁需求时，要区分合同额与已融资、已接电的产能。</li>
+</ul>
+
+<h3>来源可靠度统计</h3>
+<ul>
+  <li>官方一手（OpenAI / SEC 10-Q / Google / Anthropic / Broadcom IR / 欧盟委员会）：<b>6</b></li>
+  <li>主流 / 权威媒体（路透 / AFP / TechCrunch / 新浪科技 / 新浪财经 / 凤凰网财经 / 网易 / DoNews）：<b>8</b></li>
+  <li>区域 / 垂直媒体（TrendForce / KED Global / The Standard）：<b>3</b></li>
+  <li>待证实（可灵 4.5 preview，单源独家）：<b>1</b></li>
+</ul>
+
+<h3>完整来源清单</h3>
+<ol>
+  <li><a href="https://finance.sina.cn/2026-12-11/detail-inkcufxm4958552.d.html">科创板日报（新浪财经转载）— 可灵 4.5 preview 内测（12-11，待证实）</a></li>
+  <li><a href="https://ai.cnmo.com/news/824074.html">CNMO — 阿里 HappyWan 发布（12-08）</a></li>
+  <li><a href="https://www.163.com/dy/article/LDTBKRCG0511CPVM.html">网易 — 可灵运营主体股改（12-11）</a></li>
+  <li><a href="https://www.donews.com/news/detail/1/6795185.html">DoNews（全员信原文）— 阿里成立企业 AI 事业部（12-09）</a></li>
+  <li><a href="https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmqtf3042332.shtml">新浪科技 — 字节组织调整（12-08）</a></li>
+  <li><a href="https://finance.ifeng.com/c/8ynFf9vcDAC">凤凰网财经 — 华为昇腾发货破百万（12-12）</a></li>
+  <li><a href="https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkeahen4046139.shtml">新浪财经 — 昇腾开源软件大会（12-12）</a></li>
+  <li><a href="https://businessday.co.za/world/international-companies/2026-12-10-deepseek-said-to-seek-250bn-valuation-for-ipo-in-february">Reuters via BusinessDay — DeepSeek 拟科创板 IPO（12-10）</a></li>
+  <li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI — GPT-6.3 Astra（12-11）</a></li>
+  <li><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm">SEC EDGAR — NVIDIA 10-Q（12-09）</a></li>
+  <li><a href="https://247wallst.com/investing/2026/12/11/nvidia-is-down-17-this-week-and-testing-new-lows-as-ai-fears-spread-overseas-wheres-the-floor/">247wallst — Nvidia 近一周股价（12-11）</a></li>
+  <li><a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Google — Gemini agent 全球扩展（12-09）</a></li>
+  <li><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic — 风险报告更新（12-10）</a></li>
+  <li><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Anthropic — 密码分析使用政策更新（12-08）</a></li>
+  <li><a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026">Broadcom IR — FY26 Q4 财报（12-09）</a></li>
+  <li><a href="https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity">欧盟委员会 — AI 网络安全 Grand Challenge（12-11）</a></li>
+  <li><a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/">TechCrunch — Nscale 暂停 Anthropic 园区（12-10）</a></li>
+  <li><a href="https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/">TrendForce — 三星 4Q DRAM 涨价（12-08）</a></li>
+  <li><a href="https://www.kedglobal.com/us/tech,-media-telecom/newsView/ked202612130004">KED Global — 微软釜山扩建或转投日本（12-13）</a></li>
+  <li><a href="https://www.khaleejtimes.com/uae/amazon-executive-uae-data-centre-regional-conflict">Khaleej Times / AFP — AWS 阿联酋投资（12-12）</a></li>
+  <li><a href="https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/">The National — Khazna 200MW 完工（12-08）</a></li>
+  <li><a href="https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade">The Standard — EAC 数字与 AI 战略（12-07）</a></li>
+</ol>
+</div>
+
+<div class="foo">
+  免责声明：本报告基于 2026-12-07 ~ 12-13 公开信息整理，全部 URL 均为具体文章页，未虚构。人物与机构负面信息均带归属表述并标注可靠度；标「待证实」的条目，二次传播时请勿当作既成事实引用。推断均已注明依据与置信度。不构成任何投资建议。
+</div>
+
+</div>
+</body>
+</html>
