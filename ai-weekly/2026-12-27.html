@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global AI 周报 · 2026-12-21 ~ 12-27</title>
+<style>
+  :root{
+    --bg:#0e1117; --card:#161b26; --card2:#1c2230; --fg:#e6e9ef;
+    --muted:#9aa3b2; --line:#2a3348; --accent:#5b8cff;
+    --r1:#7ee787; --r2:#ffa657; --r3:#a5b4fc; --r4:#f0c674; --r5:#79c0ff; --r6:#f778ba;
+    --nav:#0b0e14;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;}
+  .wrap{max-width:820px;margin:0 auto;padding:18px 16px 60px;}
+  /* fixed nav */
+  .topnav{position:sticky;top:0;z-index:50;background:var(--nav);border-bottom:1px solid var(--line);padding:10px 0;}
+  .topnav .wrap{max-width:820px;margin:0 auto;padding:6px 16px;display:flex;gap:10px;flex-wrap:wrap;}
+  .topnav a{color:var(--accent);text-decoration:none;font-size:14px;font-weight:600;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);}
+  .topnav a:hover{background:var(--card2);}
+  h1{font-size:26px;margin:26px 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:22px;}
+  .sec{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0;}
+  h2{font-size:19px;margin:2px 0 14px;color:#fff;}
+  h3{font-size:16px;margin:18px 0 8px;color:var(--accent);}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;}
+  .stat{flex:1 1 100px;background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-align:center;}
+  .stat b{display:block;font-size:22px;color:var(--accent);}
+  .stat span{font-size:12px;color:var(--muted);}
+  .tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;margin-right:6px;}
+  .reveal{font-size:12px;color:var(--muted);}
+  ul{margin:6px 0 6px 0;padding-left:20px;}
+  li{margin:6px 0;}
+  .item{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0;background:var(--card2);}
+  .quad{font-size:13px;line-height:1.9;}
+  .quad .meta{color:var(--muted);}
+  .quad a{color:var(--accent);word-break:break-all;}
+  .impact{font-size:13px;color:var(--muted);margin-top:6px;}
+  .impact b{color:var(--fg);}
+  .src{font-size:12px;color:var(--muted);}
+  .R1{color:var(--r1);font-weight:700;} .R2{color:var(--r2);font-weight:700;}
+  .R3{color:var(--r3);font-weight:700;} .R4{color:var(--r4);font-weight:700;}
+  .R5{color:var(--r5);font-weight:700;} .R6{color:var(--r6);font-weight:700;}
+  .Ltag{color:var(--accent);}
+  .foo{color:var(--muted);font-size:12px;margin-top:30px;border-top:1px solid var(--line);padding-top:14px;}
+  .impact a{color:#7cc0ff}
+</style>
+<body>
+
+<div class="topnav"><div class="wrap">
+  <a href="https://pickpikyup.github.io/ai-weekly/">← 返回 AI 周报归档</a>
+  <a href="https://pickpikyup.github.io/">← 返回博客首页</a>
+</div></div>
+
+<div class="wrap">
+
+<h1>Global AI 产业周报</h1>
+<div class="sub">2026-12-21（周一）— 2026-12-27（周日） · 研究型 AI 产业分析 · 仅收录覆盖期内公开信息 · 共 16 条</div>
+
+<div class="sec">
+<h2>一、Executive Summary</h2>
+
+<div class="stats">
+  <div class="stat"><b>16</b><span>条新闻</span></div>
+  <div class="stat"><b>6</b><span>大区域</span></div>
+  <div class="stat"><b>2</b><span>条国内大厂动态</span></div>
+  <div class="stat"><b>12/3/1</b><span>可靠度 高/中高/中</span></div>
+</div>
+
+<h3>Top 3 信号</h3>
+<ol>
+  <li><b>算力管制从「卖芯片」延伸到「租算力」：</b>美国参众两院一致通过《2026 年出口管制现代化法案》（众院 12-21 以 331 比 0 通过），涵盖云端租用先进芯片与芯片追踪；特朗普 12-24 表示将签署。中国商务部表示「如美方一意孤行，中方必将坚决采取措施予以反制」。同周日本经产省也提出修订外为法，把向海外用户提供算力服务纳入出口管制。</li>
+  <li><b>电力成为 AI 扩张的硬约束：</b>美国最大电网 PJM 的 2029/2030 容量拍卖比可靠性要求少 16,313 MW，价格触及 337.83 美元/MW-日的上限，PJM 称负荷增长「主要但不完全由数据中心发展驱动」；同周 Amazon、X-energy、Vistra 宣布在宾州规划至多 960 MWe 的 12 台小型模块化反应堆。</li>
+  <li><b>前沿实验室把「安全刹车」写进流程：</b>Anthropic 公布 14 天等待期试点，新模型用于能力研究的占比约 0.3%（上一代同期约 12%）；OpenAI 要求所有涉及推理的研究任务先获批 safety case，并披露 9–11 月至少 41 次暂停模型输出。</li>
+</ol>
+
+<h3>风险雷达</h3>
+<ul>
+  <li><b>中美出口管制与反制：</b>法案签署期限为 1 月 1 日（据路透）。据路透援引两名知情人士，中方正考虑更广泛的稀土出口限制；路透称无法确定北京是否已决定实施，中方未宣布具体措施。</li>
+  <li><b>中东算力设施安全：</b>据半岛电视台，伊朗革命卫队发言人称若对伊朗的打击恢复，美国在该地区的 AI 投资将被「化为灰烬」。本刊仅转述媒体口径，不作推断。</li>
+  <li><b>电价与并网：</b>PJM 储备率 8.0%，低于 20.4% 的目标，数据中心项目的接电时间与电价存在上行压力。</li>
+  <li><b>本期缺口：</b>覆盖期内未检索到快手/可灵可核实的一手新动态，大厂板块只收录腾讯、百度两条。</li>
+</ul>
+
+<h3>互联网大厂动向（2 条 · 快手/可灵优先）</h3>
+<ul>
+  <li><b>【快手/可灵】</b>本周无可核实的一手动态。可灵 4.5 Preview 于 12-14 上线（上期覆盖期之后、本期覆盖期之前）；另有聚合站称 12-25 可灵开放平台为 4.5 预览版图生视频接口新增最多 9 张参考图，仅单一聚合站来源，<b>待证实，未收录</b>。</li>
+  <li><b>【腾讯】</b>12-24 发布并开源 Hy4.1 flash，OSWorld 2.1 成功率 74.9%，API 价格不变；12-23 发布世界生成模型 Hy World 3。</li>
+  <li><b>【百度】</b>12-23 百度智能云超级智能体大会发布企业级主动服务助理「小搭」，百度搭子称服务 7000 余家企业。</li>
+</ul>
+</div>
+
+<!-- ════ R1 中国 ════ -->
+<div class="sec"><h2>二、R1 中国</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>【腾讯】发布并开源 Hy4.1 flash：OSWorld 2.1 成功率 74.9%，API 价格维持不变</b><br>
+    <span class="meta">链接：</span><a href="https://news.qq.com/rain/a/20261224A09H9500">腾讯官方 · 腾讯新闻（12-24）</a>
+  </div>
+  <div class="impact"><b>影响：</b>OSWorld 2.1 电脑操作任务成功率由 Hy4 flash 的 68.1% 升至 74.9%（+6.8 个百分点）；API 价格维持输入 0.5 元、输出 2 元、缓存命中 0.02 元（均为每百万 tokens）。据 Pandaily 援引模型卡，总参数 220B、每 token 激活约 12B、上下文 1M。同周 12-23，腾讯混元发布世界生成模型 <a href="https://technode.com/2026/12/23/tencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds/">Hy World 3</a>（据 TechNode，先生成 8K 全景图再重建 3D 场景）。大厂在「Agent 操作电脑」能力上不加价竞争，推理侧调用量有望继续放大（推断，置信度中）。<b>来源：</b>腾讯官方 / 央广网 / Pandaily（官方 + ①媒体）<b>可靠度：高</b>（基准为厂商自报）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L4 应用与商业化</span> →
+    <b>【百度】发布企业级主动服务助理「小搭」，百度搭子称服务 7000 余家企业</b><br>
+    <span class="meta">链接：</span><a href="https://www.stdaily.com/web/gdxw/2026-12/23/content_635027.html">科技日报（12-23）</a>
+  </div>
+  <div class="impact"><b>影响：</b>12-23 在上海举办的百度智能云超级智能体大会上发布，小搭被称为「国内首个企业级主动服务助理」。百度搭子「已经落地 70 余个行业场景」「服务 7000 余家企业」，联合 160 多家生态伙伴、接入超过 1800 项专业能力。企业级 Agent 从「被动问答」转向「主动推进任务」，与上期阿里成立企业 AI 事业部同属 to B 入口竞争。<b>来源：</b>科技日报 / <a href="https://www.163.com/dy/article/LEUCLF31055040N3.html">网易号</a>（①媒体）<b>可靠度：中高</b>（发布事实多家一致，数字为公司口径）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>月之暗面发布首个 Flash 模型 Kimi K3.2 Flash：1M 上下文，面向昇腾 950DT 与平头哥芯片推理优化</b><br>
+    <span class="meta">链接：</span><a href="https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/">TechNode（12-22）</a>
+  </div>
+  <div class="impact"><b>影响：</b>原生支持图像与视频，上下文 100 万 tokens，已在 Kimi Work、Kimi Code、Kimi.com 与移动端上线。TechNode 称其针对华为昇腾 950DT 与阿里平头哥「真武」芯片做了推理优化（真武型号各家媒体写法不一）。据 <a href="https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work">SiliconANGLE</a>，定价为每百万输入 tokens 0.30 美元、输出 1.20 美元；Artificial Analysis 测得其每任务生成 27.7 万 tokens（中位数 7.97 万），偏「话多」。国产模型开始在发布时直接声明国产芯片适配，推理侧的国产替代在加速（推断，置信度中）。<b>来源：</b>TechNode / SiliconANGLE（①媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>智谱开放 GLM-5.4 权重：总参数 754B，采用 Loop Transformer 架构</b><br>
+    <span class="meta">链接：</span><a href="https://tech.ifeng.com/c/8z6EUrTtFbD">凤凰网科技（12-23）</a>
+  </div>
+  <div class="impact"><b>影响：</b>权重已在 Hugging Face、ModelScope 开放。GLM-5.4 于 11-23 发布、12-02 上线 API，本周为开放权重。这是智谱首个采用 Loop Transformer 架构的旗舰模型。据 Pandaily，许可证为自定义的「GLM-5.4 License」，非标准开源协议，连续 12 个月合计收入超 10 亿美元的模型服务商须先通过智谱安全审核。中国头部开源模型持续以超大参数量开放权重，对本地化部署的显存与互联提出更高要求（推断，置信度中）。<b>来源：</b>凤凰网科技 / <a href="https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer">Pandaily</a>（①媒体）<b>可靠度：中高</b>（未直接核对模型卡，未见基准数字）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>商务部回应美国会通过《2026 年出口管制现代化法案》：如美方一意孤行，中方必将坚决采取措施予以反制</b><br>
+    <span class="meta">链接：</span><a href="https://www.thepaper.cn/newsDetail_forward_34760363">澎湃新闻 · 商务部发言人答记者问（12-22）</a>
+  </div>
+  <div class="impact"><b>影响：</b>12-25 商务部再次表示，相关立法「严重干涉他国主权，严重破坏国际经贸秩序」，「如若实施，必将引发国际产供链的巨大震荡和混乱」（<a href="https://www.thepaper.cn/newsDetail_forward_34788067">澎湃 12-25</a>）。据美联社，中国外交部表示将「坚决反制」。另据<a href="https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/">路透</a>援引两名知情人士，中方正考虑更广泛的稀土出口限制，包括可能全面禁止；路透称无法确定北京是否已决定实施，<b>中方未宣布具体措施</b>。本刊仅转述官方与权威媒体口径。<b>来源：</b>商务部（官方，经澎湃刊发）/ 路透 / 美联社（①媒体）<b>可靠度：高</b>（官方表态）；稀土部分为匿名信源报道。</div>
+</div>
+</div>
+
+<!-- ════ R2 美国 ════ -->
+<div class="sec"><h2>三、R2 美国</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>国会一致通过《出口管制现代化法案》，众院 331 比 0；特朗普称「我会签署」</b><br>
+    <span class="meta">链接：</span><a href="https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252">ABC News（12-21）</a>
+  </div>
+  <div class="impact"><b>影响：</b>参议院 12-20（覆盖期前一天）一致通过，众议院 12-21 以 331 比 0 通过。法案把芯片分为「restricted」（含 Nvidia Blackwell）与「covered」（含 H200）两档：商务部不得向中国企业发放 restricted 级许可，covered 级许可需提前 15 天通知国会；同时打击中国企业经云服务商租用美国先进芯片，并要求对出口的先进 AI 数据中心芯片实施追踪。据<a href="https://globalnews.ca/news/12206132/trump-ai-chips-china/">路透</a>，特朗普 12-24 对 NBC 表示「这个法案可能带来很多问题，但我会签署」；据 <a href="https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063">路透</a>，签署或否决期限为 1 月 1 日。据<a href="https://www.opb.org/article/2026/12/25/trump-says-he-will-sign-a-bill-curbing-china-s-access-to-advanced-u-s-chips/">美联社</a>，特朗普称「很多细节由总统决定」。<b>来源：</b>ABC / 路透 / 美联社（①媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L0 能源</span> →
+    <b>PJM 2029/2030 容量拍卖：比可靠性要求少 16,313 MW，价格触及 337.83 美元/MW-日上限</b><br>
+    <span class="meta">链接：</span><a href="https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf">PJM 官方新闻稿（12-22）</a>
+  </div>
+  <div class="impact"><b>影响：</b>拍卖出清 131,466 MW（UCAP 与需求响应），加上 10,933 MW 固定资源承诺共 142,399 MW；RTO 整体储备率 8.0%，目标为 20.4%。PJM 称负荷增长「主要但不完全由数据中心发展驱动」，CEO David Mills 称结果是「对行业与政府的紧急行动号召」。据 <a href="https://www.powermag.com/blog/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/">POWER</a>，这是连续第三次未达可靠性目标。美国东部数据中心的接电与电价约束在加深。<b>来源：</b>PJM（官方一手）/ POWER（垂直媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L0 能源</span> →
+    <b>Amazon、X-energy、Vistra 宣布宾州 12 台 Xe-100 小型堆项目，规划至多 960 MWe</b><br>
+    <span class="meta">链接：</span><a href="https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/">X-energy 官方新闻稿（12-21）</a>
+  </div>
+  <div class="impact"><b>影响：</b>项目位于 Vistra 的 Beaver Valley 核电站（现有两台机组共 1,872 MW），目前处于可行性论证阶段，尚待最终投资决定；Amazon 共同出资可行性工作，并在项目投运后签长期购电协议。这是三方「2039 年前新增 5 GW 以上 Xe-100」计划中的第三个项目。超大规模云厂直接下场锁定新增核电，但投运时间尚未公布。<b>来源：</b>X-energy（官方一手）/ <a href="https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal">Tom's Hardware</a>（①媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L6 安全治理</span> →
+    <b>Anthropic 公布 14 天「限速」试点：新模型用于能力研究的占比约 0.3%，上一代同期约 12%</b><br>
+    <span class="meta">链接：</span><a href="https://www.anthropic.com/news/piloting-a-speed-limit">Anthropic 官方（12-21）</a>
+  </div>
+  <div class="impact"><b>影响：</b>「Model 8」于 12-03 完成训练，随后 14 天内可用于安全工作、不得用于能力研究（包括算力倍增研究、编写 kernel 加速训练、为能力构建环境与数据等）。Anthropic 估算其用于能力研究的占比约 0.3%，Model 7 在头 14 天约 12%，降幅约 98%。下一步将测试按位置区分的规则、组织红队找漏洞，并考虑对未来模型延长等待期。<b>来源：</b>Anthropic 官方 + <a href="https://yourstory.com/ai-story/ai-self-improvement-anthropic-14-day-brake">YourStory</a>（官方 + ①媒体）<b>可靠度：高</b>（数据为公司自估）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L6 安全治理</span> →
+    <b>OpenAI：所有涉及推理的研究任务须先获批 safety case，9–11 月至少 41 次暂停模型输出</b><br>
+    <span class="meta">链接：</span><a href="https://openai.com/index/openai-safety-cases-update">OpenAI 官方（12-22）</a>
+  </div>
+  <div class="impact"><b>影响：</b>审批由名为 Control Room 的系统自动执行。9 月至 11 月，主线前沿 RL 与后训练中至少 41 次暂停模型输出，其中 33 次由监控或控制失效触发。智能体集群研究于 9-10 暂停、10-20 恢复，恢复时并发上限为 64 个智能体，10-28 提高到 2,048 个。安全审批正在成为前沿研发的常设环节，会影响研究节奏与算力排期（推断，置信度中）。<b>来源：</b>OpenAI 官方（官方一手）<b>可靠度：高</b>（数据为公司自报）。</div>
+</div>
+</div>
+
+<!-- ════ R3 欧洲 ════ -->
+<div class="sec"><h2>四、R3 欧洲</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R3">R3 欧洲</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>Cohere 完成与德国 Aleph Alpha 合并，主打主权 AI</b><br>
+    <span class="meta">链接：</span><a href="https://globalnews.ca/news/12205113/cohere-merger-german-ai-company/">加拿大通讯社（经 Global News 刊发，12-23）</a>
+  </div>
+  <div class="impact"><b>影响：</b>合并于 4 月宣布，已获所需监管批准，双方未披露财务条款与交易结构。合并后统一使用 Cohere 品牌，「立足加拿大与德国」；Aleph Alpha 前联席 CEO Ilhan Scheer 任 COO，联合创始人 Samuel Weinbach 任首席研究官。据 <a href="https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains">ITPro</a>，Cohere 计划扩大与 Schwarz Digits、STACKIT 的合作。Cohere 总部在加拿大，归入欧洲区是因为这是欧洲主权 AI 的整合。<b>来源：</b>加拿大通讯社 / ITPro（①媒体）<b>可靠度：高</b>（估值各家报道不一，未采信）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R3">R3 欧洲</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>Mistral 成立科研团队 Mistral Discovery，合作方含 CNRS、INRIA、CERN、ASML、Samsung</b><br>
+    <span class="meta">链接：</span><a href="https://mistral.ai/news/mistral-discovery/">Mistral 官方（12-22）</a>
+  </div>
+  <div class="impact"><b>影响：</b>团队目前约十余名科学家。Mistral 自报：Mistral 5 Flash 在今年 IMO 拿到 42/42，成本不到 1 美元（Claude 为 51 美元）；12-05 的 Putnam 竞赛中 Flash 与 Nano 均解出 12 题中的 11 题；并称其模型比开源竞品 Kimi K3.1「小 7 倍」。欧洲模型厂商在用「小模型 + 科研场景」差异化竞争。<b>来源：</b>Mistral 官方（官方一手）<b>可靠度：中高</b>（基准均为厂商自报，未见独立评测）。</div>
+</div>
+</div>
+
+<!-- ════ R4 亚太 ════ -->
+<div class="sec"><h2>五、R4 亚太</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R4">R4 亚太</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>日本拟修订外为法，把向海外用户提供数据中心算力纳入出口管制</b><br>
+    <span class="meta">链接：</span><a href="https://www.devdiscourse.com/article/international/4024491-japan-plans-curbs-on-overseas-access-to-data-centre-computing-power">Reuters（经 Devdiscourse 刊发，12-22）</a>
+  </div>
+  <div class="impact"><b>影响：</b>目的是堵住海外用户「不进口实物即可使用强大算力」的漏洞，计划明年修订《外汇及外国贸易法》，把「向海外用户提供计算服务」纳入管制。经产省称不会是全面禁止，也不针对特定国家，电商等常规商业用途不受影响；同时将收紧经第三国中转先进半导体的管理。据<a href="https://ryukyushimpo.jp/kyodo/entry-5648284.html">共同社</a>，经产省 12-22 表明修法方针，并将提高对非法出口的处罚。与美国法案打击「云端租用」同周出现。<b>来源：</b>路透 / 共同社（①媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R4">R4 亚太</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>SK 海力士承诺 100 亿美元投入外部管理的 AI 与半导体基金</b><br>
+    <span class="meta">链接：</span><a href="https://www.koreaherald.com/article/10979378">The Korea Herald（12-24）</a>
+  </div>
+  <div class="impact"><b>影响：</b>董事会 12-23 批准、12-24 公布，基金设立后于 2027 年按季度以现金出资，金额与节奏可随市场调整；由外部管理人独立选择投资标的，覆盖机器人、自动驾驶等 AI 领域。截至 9 月底 SK 海力士持有现金 114.5 万亿韩元，并维持至少 50% 自由现金流回馈股东的政策。存储涨价带来的现金正被转投更广的 AI 产业链。<b>来源：</b>Korea Herald / <a href="https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735">Korea JoongAng Daily</a>（①媒体）<b>可靠度：高</b>。</div>
+</div>
+</div>
+
+<!-- ════ R5 中东 ════ -->
+<div class="sec"><h2>六、R5 中东</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R5">R5 中东</span> → <span class="Ltag">L1 算力</span> →
+    <b>据半岛电视台：伊朗革命卫队发言人称若打击恢复，美国在该地区的 AI 投资将被「化为灰烬」</b><br>
+    <span class="meta">链接：</span><a href="https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake">Al Jazeera（12-25）</a>
+  </div>
+  <div class="impact"><b>影响：</b>据报道，发言人 Hossein Mohebbi 在面向美国公众的讲话中作此表示，未点名具体设施。报道回顾，3 月 1 日阿联酋两座 AWS 数据中心遭无人机袭击，伊朗革命卫队宣称负责。报道未提及美国或海湾国家政府的正式回应。本刊仅转述媒体口径，不作推断。<b>来源：</b>半岛电视台 / <a href="https://www.outlookindia.com/international/iran-warns-us-ai-investments-could-be-reduced-to-ashes-if-war-resumes">Outlook India</a>（引伊朗官方通讯社 IRNA，①媒体）<b>可靠度：高</b>（就「发表了该表态」而言）。</div>
+</div>
+</div>
+
+<!-- ════ R6 非洲 ════ -->
+<div class="sec"><h2>七、R6 非洲</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R6">R6 非洲</span> → <span class="Ltag">L6 安全治理</span> →
+    <b>肯尼亚央行发布支付机构开户指令：不得仅凭 AI 决策建立客户或商户关系</b><br>
+    <span class="meta">链接：</span><a href="https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/">TechAfrica News（12-21）</a>
+  </div>
+  <div class="impact"><b>影响：</b>依据《国家支付系统法》发布。<a href="https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf">指令原文</a>第 14 条规定「支付服务提供商不得仅基于 AI 生成的决策建立或维持客户或商户关系」，复杂、高风险、被拒或有争议的案例须人工复核；第 20 条要求在 24 小时内向央行报告可能重大影响开户或身份核验系统安全的事件。非洲金融监管开始对 AI 自动化决策设边界。<b>来源：</b>肯尼亚央行（官方文件）/ TechAfrica News（区域媒体）<b>可靠度：中</b>（指令文件未注明签发日期，首见报道为 12-21，发布日期待证实）。</div>
+</div>
+</div>
+
+<!-- ════ 底部 ════ -->
+<div class="sec">
+<h2>八、本周三大趋势</h2>
+<ol>
+  <li><b>出口管制的对象从「芯片」扩展到「算力服务」：</b>美国法案打击云端租用并要求芯片追踪，日本拟把向海外提供算力纳入外为法，中方表示将反制。</li>
+  <li><b>电力从成本项变成扩张上限：</b>PJM 连续第三次拍卖未达可靠性目标，云厂直接锁定新增核电，但新增核电的投运时间尚未公布。</li>
+  <li><b>安全审批与模型发布同步「制度化」：</b>Anthropic 的等待期、OpenAI 的 safety case、Google DeepMind 12-21 推出的<a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">智能体实时安全监督</a>，都把安全检查嵌进研发和产品流程。</li>
+</ol>
+
+<h3>对算力 / 云厂商意义（推断，置信度中）</h3>
+<ul>
+  <li><b>海外租赁与云端交付的合规成本上升：</b>美日同周把「远程使用算力」纳入管制视野，跨境算力租赁需要更细的客户尽调与用途审查。依据为本期美国法案与日本经产省 2 条信息。</li>
+  <li><b>国产芯片的推理适配进入发布清单：</b>Kimi K3.2 Flash 发布即声明适配昇腾与平头哥芯片，模型厂把国产卡写进发布说明，说明推理侧需求在向国产平台迁移。依据为本期 1 条模型发布信息，样本少。</li>
+  <li><b>选址看电：</b>PJM 储备率与核电项目时间表显示，美国东部新增数据中心的接电确定性在下降；评估海外算力需求时，要区分合同容量与已获电力承诺的容量。</li>
+</ul>
+
+<h3>来源可靠度统计</h3>
+<ul>
+  <li>主链接为官方一手（腾讯 / 商务部经澎湃 / PJM / X-energy / Anthropic / OpenAI / Mistral）：<b>7</b></li>
+  <li>主链接为主流 / 权威媒体（科技日报 / 凤凰网 / ABC / 加拿大通讯社 / 路透 / Korea Herald / 半岛电视台）：<b>7</b></li>
+  <li>主链接为区域 / 垂直媒体（TechNode / TechAfrica News）：<b>2</b></li>
+  <li>可靠度分布：高 12 / 中高 3 / 中 1；待证实未收录：1（可灵 9 图参考，单一聚合站）</li>
+</ul>
+
+<h3>完整来源清单</h3>
+<ol>
+  <li><a href="https://news.qq.com/rain/a/20261224A09H9500">腾讯 — Hy4.1 flash 发布（12-24）</a></li>
+  <li><a href="https://tech.cnr.cn/techgd/20261224/t20261224_527914494.shtml">央广网 — 腾讯混元发布并开源 Hy4.1 flash（12-24）</a></li>
+  <li><a href="https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context">Pandaily — Hy4.1 flash 参数（12-25）</a></li>
+  <li><a href="https://technode.com/2026/12/23/tencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds/">TechNode — 腾讯 Hy World 3（12-23）</a></li>
+  <li><a href="https://www.stdaily.com/web/gdxw/2026-12/23/content_635027.html">科技日报 — 百度智能云超级智能体大会（12-23）</a></li>
+  <li><a href="https://www.163.com/dy/article/LEUCLF31055040N3.html">网易号 — 百度搭子发布「小搭」（12-24）</a></li>
+  <li><a href="https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/">TechNode — Kimi K3.2 Flash（12-22）</a></li>
+  <li><a href="https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work">SiliconANGLE — Kimi K3.2 Flash 定价（12-22）</a></li>
+  <li><a href="https://tech.ifeng.com/c/8z6EUrTtFbD">凤凰网科技 — 智谱开放 GLM-5.4 权重（12-23）</a></li>
+  <li><a href="https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer">Pandaily — GLM-5.4 开放权重与许可证（12-25）</a></li>
+  <li><a href="https://www.thepaper.cn/newsDetail_forward_34760363">澎湃 — 商务部回应美国会通过出口管制法案（12-22）</a></li>
+  <li><a href="https://www.thepaper.cn/newsDetail_forward_34788067">澎湃 — 商务部再回应（12-25）</a></li>
+  <li><a href="https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/">Reuters via BNN Bloomberg — 中方考虑稀土限制（据报，12-23）</a></li>
+  <li><a href="https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252">ABC News — 众院 331 比 0 通过（12-21）</a></li>
+  <li><a href="https://globalnews.ca/news/12206132/trump-ai-chips-china/">Reuters via Global News — 特朗普称将签署（12-24）</a></li>
+  <li><a href="https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063">Reuters via Investing.com — 特朗普表态时间线（12-24）</a></li>
+  <li><a href="https://www.opb.org/article/2026/12/25/trump-says-he-will-sign-a-bill-curbing-china-s-access-to-advanced-u-s-chips/">AP via OPB — 特朗普称将签署（12-25）</a></li>
+  <li><a href="https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf">PJM — 2029/2030 容量拍卖结果（12-22）</a></li>
+  <li><a href="https://www.powermag.com/blog/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/">POWER — PJM 缺口连续第三次（12-23）</a></li>
+  <li><a href="https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/">X-energy — 宾州 Xe-100 项目（12-21）</a></li>
+  <li><a href="https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal">Tom's Hardware — Amazon 第三个核电项目（12-22）</a></li>
+  <li><a href="https://www.anthropic.com/news/piloting-a-speed-limit">Anthropic — 14 天限速试点（12-21）</a></li>
+  <li><a href="https://yourstory.com/ai-story/ai-self-improvement-anthropic-14-day-brake">YourStory — Anthropic 14 天试点（12-22）</a></li>
+  <li><a href="https://openai.com/index/openai-safety-cases-update">OpenAI — safety cases 更新（12-22）</a></li>
+  <li><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind — 智能体实时安全监督（12-21）</a></li>
+  <li><a href="https://globalnews.ca/news/12205113/cohere-merger-german-ai-company/">Canadian Press via Global News — Cohere 完成合并（12-23）</a></li>
+  <li><a href="https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains">ITPro — Cohere 与 Aleph Alpha（12-23）</a></li>
+  <li><a href="https://mistral.ai/news/mistral-discovery/">Mistral — Mistral Discovery（12-22）</a></li>
+  <li><a href="https://www.devdiscourse.com/article/international/4024491-japan-plans-curbs-on-overseas-access-to-data-centre-computing-power">Reuters via Devdiscourse — 日本拟管制海外算力使用（12-22）</a></li>
+  <li><a href="https://ryukyushimpo.jp/kyodo/entry-5648284.html">共同社（琉球新报转载）— 外为法修订方针（12-22）</a></li>
+  <li><a href="https://www.koreaherald.com/article/10979378">Korea Herald — SK 海力士 100 亿美元基金（12-24）</a></li>
+  <li><a href="https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039735">Korea JoongAng Daily — SK 海力士基金（12-24）</a></li>
+  <li><a href="https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake">Al Jazeera — 伊朗革命卫队表态（12-25）</a></li>
+  <li><a href="https://www.outlookindia.com/international/iran-warns-us-ai-investments-could-be-reduced-to-ashes-if-war-resumes">Outlook India — 伊朗革命卫队表态（引 IRNA，12-25）</a></li>
+  <li><a href="https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/">TechAfrica News — 肯尼亚央行 AI 开户指令（12-21）</a></li>
+  <li><a href="https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf">肯尼亚央行 — 指令原文（PDF）</a></li>
+</ol>
+</div>
+
+<div class="foo">
+  免责声明：本报告基于 2026-12-21 ~ 12-27 公开信息整理，全部 URL 均为具体文章页或官方文件，未虚构。人物与机构负面信息、地缘政治内容均带归属表述并标注可靠度；标「待证实」的条目未收录。推断均已注明依据与置信度。不构成任何投资建议。
+</div>
+
+</div>
+</body>
+</html>
