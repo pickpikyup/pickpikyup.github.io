@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global AI 周报 · 2026-12-14 ~ 12-20</title>
+<style>
+  :root{
+    --bg:#0e1117; --card:#161b26; --card2:#1c2230; --fg:#e6e9ef;
+    --muted:#9aa3b2; --line:#2a3348; --accent:#5b8cff;
+    --r1:#7ee787; --r2:#ffa657; --r3:#a5b4fc; --r4:#f0c674; --r5:#79c0ff; --r6:#f778ba;
+    --nav:#0b0e14;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;}
+  .wrap{max-width:820px;margin:0 auto;padding:18px 16px 60px;}
+  /* fixed nav */
+  .topnav{position:sticky;top:0;z-index:50;background:var(--nav);border-bottom:1px solid var(--line);padding:10px 0;}
+  .topnav .wrap{max-width:820px;margin:0 auto;padding:6px 16px;display:flex;gap:10px;flex-wrap:wrap;}
+  .topnav a{color:var(--accent);text-decoration:none;font-size:14px;font-weight:600;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);}
+  .topnav a:hover{background:var(--card2);}
+  h1{font-size:26px;margin:26px 0 4px;}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:22px;}
+  .sec{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0;}
+  h2{font-size:19px;margin:2px 0 14px;color:#fff;}
+  h3{font-size:16px;margin:18px 0 8px;color:var(--accent);}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;}
+  .stat{flex:1 1 100px;background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-align:center;}
+  .stat b{display:block;font-size:22px;color:var(--accent);}
+  .stat span{font-size:12px;color:var(--muted);}
+  .tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;margin-right:6px;}
+  .reveal{font-size:12px;color:var(--muted);}
+  ul{margin:6px 0 6px 0;padding-left:20px;}
+  li{margin:6px 0;}
+  .item{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0;background:var(--card2);}
+  .quad{font-size:13px;line-height:1.9;}
+  .quad .meta{color:var(--muted);}
+  .quad a{color:var(--accent);word-break:break-all;}
+  .impact{font-size:13px;color:var(--muted);margin-top:6px;}
+  .impact b{color:var(--fg);}
+  .src{font-size:12px;color:var(--muted);}
+  .R1{color:var(--r1);font-weight:700;} .R2{color:var(--r2);font-weight:700;}
+  .R3{color:var(--r3);font-weight:700;} .R4{color:var(--r4);font-weight:700;}
+  .R5{color:var(--r5);font-weight:700;} .R6{color:var(--r6);font-weight:700;}
+  .Ltag{color:var(--accent);}
+  .foo{color:var(--muted);font-size:12px;margin-top:30px;border-top:1px solid var(--line);padding-top:14px;}
+  .impact a{color:#7cc0ff}
+</style>
+<body>
+
+<div class="topnav"><div class="wrap">
+  <a href="https://pickpikyup.github.io/ai-weekly/">← 返回 AI 周报归档</a>
+  <a href="https://pickpikyup.github.io/">← 返回博客首页</a>
+</div></div>
+
+<div class="wrap">
+
+<h1>Global AI 产业周报</h1>
+<div class="sub">2026-12-14（周一）— 2026-12-20（周日） · 研究型 AI 产业分析 · 仅收录覆盖期内公开信息 · 共 13 条</div>
+
+<div class="sec">
+<h2>一、Executive Summary</h2>
+
+<div class="stats">
+  <div class="stat"><b>13</b><span>条新闻</span></div>
+  <div class="stat"><b>6</b><span>大区域</span></div>
+  <div class="stat"><b>2</b><span>条国内大厂动态</span></div>
+  <div class="stat"><b>10/2/1</b><span>可靠度 高/中高/中</span></div>
+</div>
+
+<h3>Top 3 信号</h3>
+<ol>
+  <li><b>视频生成进入「长时长 + 低价」竞争：</b>快手 12-14 发布 Kling 4.5 Preview，单次最长生成 45 秒；字节 12-16 发布 Seedance 2.6，并披露豆包大模型日均 Tokens 调用量 400 万亿、同比增长 6 倍。</li>
+  <li><b>对华芯片渠道继续收紧：</b>据路透援引知情人士，英伟达暂停向中国客户供应 L20、RTX Pro 5000、RTX Pro 6000D 等合规芯片（英伟达未置评）；12-17 参议院听证聚焦芯片经新加坡公司流入中国的调查。</li>
+  <li><b>美国以外的算力建设加速：</b>Anthropic 15 年租下悉尼 55MW 数据中心，Omantel 牵头 15 亿美元以上的 150MW 阿曼 AI 数据中心，Mistral 获法国国家担保的 2.29 亿欧元贷款，沙特 Humain 签约电力基础设施。</li>
+</ol>
+
+<h3>风险雷达</h3>
+<ul>
+  <li><b>出口许可不确定性：</b>Omantel 项目计划使用英伟达 Vera Rubin 芯片，需要美国出口许可，目前尚未获批。</li>
+  <li><b>面向未成年人的 AI 监管：</b>Google 就 FTC 指控支付 10 亿美元和解，FTC 称这是违反联邦儿童网络隐私法的最大罚款。</li>
+  <li><b>英伟达对华供货：</b>暂停原因和持续时间不明，英伟达未置评。</li>
+</ul>
+
+<h3>互联网大厂动向（2 条 · 快手/可灵优先）</h3>
+<ul>
+  <li><b>【快手/可灵】</b>12-14 晚发布 Kling 4.5 Preview：单次 3–45 秒，480p 样片 + 1080p 正片，向部分企业客户与开发者开放 API。</li>
+  <li><b>【字节】</b>12-16 火山引擎 Force 大会发布 Seedance 2.6 等模型；字节大模型业务 ARR 截至 11 月底超过 500 亿元。</li>
+</ul>
+</div>
+
+<!-- ════ R1 中国 ════ -->
+<div class="sec"><h2>二、R1 中国</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>【快手】发布视频生成模型 Kling 4.5 Preview：单次最长 45 秒，新增 480p 样片模式</b><br>
+    <span class="meta">链接：</span><a href="https://tech.ifeng.com/c/8yrJiaTx31y">凤凰网科技（12-14）</a>
+  </div>
+  <div class="impact"><b>影响：</b>12-14 晚面向会员开放体验，并向部分企业客户与开发者开放 API，支持 MCP 与 CLI 调用。支持 3 至 45 秒单次生成，提示词上限 16,000 tokens；先用 480p 样片低成本试验，确认后生成 1080p 正片。据<a href="https://news.qq.com/rain/a/20261215A04H5T00">全天候科技</a>，可灵在 X 上披露的海外价格为 480p 最低 0.014 美元/秒、1080p 0.072 美元/秒；正式版仍在迭代，定价体系尚未公布。阿里 HappyWan（12-08 发布）同样支持 45 秒，长视频生成已成为国内大厂的同期竞争点。<b>来源：</b>凤凰网 / 腾讯新闻（①媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L4 应用与商业化</span> →
+    <b>【字节】火山引擎 Force 大会发布 Seedance 2.6；豆包日均 Tokens 调用量 400 万亿，同比增长 6 倍</b><br>
+    <span class="meta">链接：</span><a href="https://www.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html">新华网（12-16）</a>
+  </div>
+  <div class="impact"><b>影响：</b>12-16 在上海举行，同时发布 Seed-World 1.0 Preview、Seed3D 3.0、托管智能体平台 Managed Agents 等，Seedance 2.6 API「近期上线」。新华网报道：字节大模型业务 ARR 截至 11 月底超过 500 亿元，豆包工作上线 4 个月日活突破 1200 万，与飞书的企业客户 ARR 合计超过 65 亿元。据<a href="http://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeieyu8076739.shtml">澎湃新闻</a>，字节跳动 CEO 梁汝波称视频生成 Tokens 只占字节全部推理 Tokens 的 1.4%。推理调用量持续高增，推理算力需求仍在扩张（推断，置信度中）。<b>来源：</b>新华网 / 澎湃新闻（①媒体）<b>可靠度：高</b>（数字为公司口径）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R1">R1 中国</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>DeepSeek 发布 V4.1 Flash 1214：并行工具调用、后台操作电脑，API 价格不变</b><br>
+    <span class="meta">链接：</span><a href="https://api-docs.deepseek.com/news/news261214/">DeepSeek 官方（12-14）</a>
+  </div>
+  <div class="impact"><b>影响：</b>已在网页、App 和 API 上线，权重同步开放到 Hugging Face 与 ModelScope。官方称并行工具调用在输出长度相当时「大幅缩短端到端任务耗时」；另公布两项内部评测，其中 Internal-Ascend-Kernel-Bench 评估为昇腾 950DT 编写 kernel 的能力。据<a href="https://finance.sina.com.cn/roll/2026-12-21/doc-inkeweav7726970.shtml">每日经济新闻</a>按 OpenRouter 数据测算，12-14 至 12-20 该模型周调用量 110 万亿 Token，占全球总量三分之一以上。<b>来源：</b>DeepSeek 官方 / 每日经济新闻（官方 + ①媒体）<b>可靠度：高</b>（调用量为 OpenRouter 口径）。</div>
+</div>
+</div>
+
+<!-- ════ R2 美国 ════ -->
+<div class="sec"><h2>三、R2 美国</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L1 算力</span> →
+    <b>据路透：英伟达暂停向中国供应 L20、RTX Pro 5000、RTX Pro 6000D 等合规芯片</b><br>
+    <span class="meta">链接：</span><a href="https://scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources">SCMP（12-15）</a>
+  </div>
+  <div class="impact"><b>影响：</b>据<a href="https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/">路透</a>报道，英伟达告知中国客户上述产品线将「不再供应」，12 月计划的少量 RTX Pro 5500 出货也被取消；SCMP 援引两名知情人士。报道称暂停原因与持续时间尚不清楚。英伟达未回应置评请求，<b>官方未确认</b>。<b>来源：</b>路透 / SCMP（①媒体）<b>可靠度：中高</b>（匿名信源，多家转述一致）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>参议院银行委员会出口管制听证：议员质询商务部对新加坡 Megaspeed 的处理</b><br>
+    <span class="meta">链接：</span><a href="https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/">OPB（12-17）</a>
+  </div>
+  <div class="impact"><b>影响：</b>据 OPB 报道，新加坡数据中心公司 Megaspeed 因涉嫌将英伟达芯片转运至中国而受调查；议员关注的是英伟达据报将其列入内部禁售名单、与商务部将其列入实体清单之间相隔约 18 个月。商务部长卢特尼克称两者「实际上是一样的」，「区别只是一个公开、一个不公开」（据<a href="https://techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee">听证会文字记录</a>）。所涉调查均为报道与议员陈述，<b>当事方未公开回应</b>。<b>来源：</b>OPB / Tech Policy Press（①媒体）<b>可靠度：高</b>（就听证内容而言）。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L6 安全治理</span> →
+    <b>Google 就 FTC 指控支付 10 亿美元和解，允许学校关闭搜索中的 AI 功能</b><br>
+    <span class="meta">链接：</span><a href="https://opb.org/article/2026/12/16/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-dollar1b-settlement">美联社（经 OPB 刊发，12-16）</a>
+  </div>
+  <div class="impact"><b>影响：</b>FTC 称这是违反联邦儿童网络隐私法的最大罚款。FTC 指控 Google 在未提供家长关闭选项的情况下，把 AI 功能「欺骗性且不公平地」集成进面向儿童的搜索。未来几个月内，全球 K-12 学校可选用不含 AI Overviews、AI Mode 等功能的搜索版本，家长也可为孩子的账号做同样设置。Google 表示仍认为负责任设计的 AI 功能对学生学习有积极作用。<b>来源：</b>美联社 / <a href="https://www.aljazeera.com/economy/2026/12/17/google-agrees-to-1bn-settlement-over-ai-use-in-schools">半岛电视台</a>（①媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R2">R2 美国</span> → <span class="Ltag">L4 应用与商业化</span> →
+    <b>OpenAI 推出 Skydive：在 Mac 版 ChatGPT 里用语音和文字操控电脑</b><br>
+    <span class="meta">链接：</span><a href="https://fastcompany.com/91658001/openai-skydive-ai-model-release">Fast Company（12-14）</a>
+  </div>
+  <div class="impact"><b>影响：</b>面向欧洲经济区、英国、瑞士以外的全部 Pro 订阅用户和全球 Business Premium 用户开放；Plus 与 Business Standard 用户在假期可限时使用。OpenAI 称在 OSWorld 基准上，Skydive 两分钟完成人类需要两小时的任务；研究员 Ari Weinstein 称「我们现在比键盘和鼠标还快」。<b>来源：</b>Fast Company / <a href="https://www.thenationalnews.com/future/2026/12/18/ai-explained-will-openais-skydive-change-computing-forever/">The National</a>（①媒体）<b>可靠度：高</b>（速度数据为 OpenAI 自报）。</div>
+</div>
+</div>
+
+<!-- ════ R3 欧洲 ════ -->
+<div class="sec"><h2>四、R3 欧洲</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R3">R3 欧洲</span> → <span class="Ltag">L3 模型&算法</span> →
+    <b>Mistral 5 Nano 与 Flash 公开预览：开放权重，与英伟达联合预训练</b><br>
+    <span class="meta">链接：</span><a href="https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview">Mistral 官方发布说明（12-17）</a>
+  </div>
+  <div class="impact"><b>影响：</b>两款均为 MoE 架构：Nano 总参数 95B、激活 6.7B；Flash 总参数 422B、激活 24.1B。上下文均为 1M tokens，权重以 Mistral Ecosystem Open Weight License 发布到 Hugging Face。模型通过 Nemotron Coalition 与英伟达联合预训练，后训练由 Mistral 完成。定价：Nano 每百万输入 tokens 0.105 美元、输出 0.30 美元；Flash 输入 0.21 美元、输出 0.60 美元。<b>来源：</b>Mistral 官方 / <a href="https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/">SiliconANGLE</a>（官方 + ①媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R3">R3 欧洲</span> → <span class="Ltag">L1 算力</span> →
+    <b>Mistral 获法国国家担保的 2.29 亿欧元贷款，扩建巴黎南郊 Les Ulis 算力</b><br>
+    <span class="meta">链接：</span><a href="https://datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding">DCD（12-17）</a>
+  </div>
+  <div class="impact"><b>影响：</b>TNW 12-15 首报、DCD 12-17 跟进。贷款方为 La Banque Postale、东方汇理银行、Natixis CIB、法国巴黎银行、Bpifrance 和汇丰；法国政府通过 Bpifrance Assurance Export 承担部分贷款风险，这是「战略项目担保」机制下的首笔 AI 算力融资。Mistral 目标是到 2027 年底在欧洲拥有 200MW 算力。欧洲主权 AI 正在用「国家担保 + 银行贷款」为自建算力融资。<b>来源：</b>DCD / <a href="https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing">TNW</a>（垂直媒体）<b>可靠度：高</b>。</div>
+</div>
+</div>
+
+<!-- ════ R4 亚太 ════ -->
+<div class="sec"><h2>五、R4 亚太</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R4">R4 亚太</span> → <span class="Ltag">L1 算力</span> →
+    <b>Anthropic 15 年租下 Macquarie 悉尼 IC3 Super West 数据中心整栋 55MW</b><br>
+    <span class="meta">链接：</span><a href="https://w.media/anthropic-signs-15-year-lease-for-all-of-macquaries-ic3-superwest-data-centre/">W.Media（12-15）</a>
+  </div>
+  <div class="impact"><b>影响：</b>租期 15 年，续租选择权在 Anthropic。Macquarie 未披露合同总额，W.Media 称路透报道为「超过 30 亿澳元」；Macquarie 预计该租约每年带来约 2.3 亿澳元 EBITDA，首年现金基础租金约 1.9 亿澳元。Macquarie 称交付全部容量不需要额外的外部电力或水务基础设施投资。<b>来源：</b>W.Media / <a href="https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie">TNW</a>（垂直媒体）<b>可靠度：中高</b>（合同金额未经公司披露，各家报道口径不一）。</div>
+</div>
+</div>
+
+<!-- ════ R5 中东 ════ -->
+<div class="sec"><h2>六、R5 中东</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R5">R5 中东</span> → <span class="Ltag">L1 算力</span> →
+    <b>Omantel 牵头财团在阿曼萨拉拉投资 15 亿美元以上，建设 150MW AI 数据中心</b><br>
+    <span class="meta">链接：</span><a href="https://www.thenationalnews.com/future/technology/2026/12/14/omantel-and-brookfields-radiant-team-up-to-build-15bn-data-centre-in-salalah/">The National（12-14）</a>
+  </div>
+  <div class="impact"><b>影响：</b>合作方包括 Brookfield 旗下 Radiant、OQ Alternative Energy 和一家未具名的阿曼主权基金。首期 50MW 预计 2028 年上半年投运。项目拟采用英伟达 Vera Rubin 芯片，需获美国出口许可；据 <a href="https://enterpriseam.com/infrastructure/2026/12/16/omantel-leads-a-consortium-putting-more-than-usd-1-5-bn-into-a-150-mw-salalah-ai-data-center/">EnterpriseAM 援引路透</a>，Omantel CEO 称有信心获批。<b>来源：</b>The National / 路透（①媒体）<b>可靠度：高</b>。</div>
+</div>
+
+<div class="item">
+  <div class="quad">
+    <span class="R5">R5 中东</span> → <span class="Ltag">L0 能源</span> →
+    <b>沙特 Humain 与沙特能源两家子公司签约，为 AI 数据中心建设电力设施</b><br>
+    <span class="meta">链接：</span><a href="https://tradearabia.com/News/491530/Saudi-Energy-subsidiaries-sign-contracts-with-HUMAIN-to-power-AI-data-centres">TradeArabia（12-20）</a>
+  </div>
+  <div class="impact"><b>影响：</b>Solutions Valley 公司与沙特电力项目开发公司（PDC）将为 Humain 供应并安装 6 座高压移动变电站，接入输电网，并建设配电网络。据 <a href="https://datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure">DCD</a>，移动变电站用于永久变电站建成前的初期供电，Humain 首个 AI 园区目标 2027 年一季度启用。<b>来源：</b>TradeArabia / DCD（①媒体 / 垂直媒体）<b>可靠度：高</b>。</div>
+</div>
+</div>
+
+<!-- ════ R6 非洲 ════ -->
+<div class="sec"><h2>七、R6 非洲</h2>
+
+<div class="item">
+  <div class="quad">
+    <span class="R6">R6 非洲</span> → <span class="Ltag">L7 政策与资本流向</span> →
+    <b>加蓬发布 2026–2030 国家 AI 战略：7 大方向、16 项目标、8 个优先项目</b><br>
+    <span class="meta">链接：</span><a href="https://www.africactu.com/afrique/gabon-strategie-ia-2026-2030-loi-cadre/">Africactu（12-20）</a>
+  </div>
+  <div class="impact"><b>影响：</b>12-18 在利伯维尔发布，与联合国开发计划署合作制定，目标是 2030 年前培养 2000 名 AI 从业者。会上讨论了一部 AI 监管框架法草案，<b>尚未通过</b>；战略本身仍待最终确认。<b>来源：</b>Africactu（区域媒体）/ <a href="https://innovation-village.com/ai-africa-intelligence-december-17-23-2026-vol-35/">Innovation Village</a>（周报汇编）<b>可靠度：中</b>（只有一家一手报道）。</div>
+</div>
+</div>
+
+<!-- ════ 底部 ════ -->
+<div class="sec">
+<h2>八、本周三大趋势</h2>
+<ol>
+  <li><b>视频与 Agent 成为国内大厂的主战场：</b>快手、阿里都做到 45 秒长视频；字节披露推理调用量 400 万亿/日；DeepSeek 与 OpenAI 同周推出「操作电脑」能力。</li>
+  <li><b>对华芯片在「渠道」层面收紧：</b>继 H200 之后，合规型号也传出暂停供应，国会对转运链条的追问在加强。</li>
+  <li><b>算力建设去中心化：</b>澳大利亚、阿曼、沙特、法国同周出现数据中心或配套电力、融资动作，区域算力的融资与电力配套在同步落地。</li>
+</ol>
+
+<h3>对算力 / 云厂商意义（推断，置信度中）</h3>
+<ul>
+  <li><b>推理需求是增长主线：</b>字节日均 400 万亿 Tokens、DeepSeek 单周 110 万亿 Token（OpenRouter 口径），说明需求增量主要在推理侧。依据为本期 2 条数据，均为公司或第三方平台口径。</li>
+  <li><b>国产芯片适配在模型层显性化：</b>DeepSeek 把昇腾 950DT kernel 编写纳入内部评测，与英伟达合规芯片供应不确定同周出现。依据为本期 2 条信息，二者没有已证实的因果关系。</li>
+  <li><b>海外项目的芯片许可是关键变量：</b>Omantel 项目需要美国许可才能用 Vera Rubin，中东算力项目的进度取决于美国出口审批。</li>
+</ul>
+
+<h3>来源可靠度统计</h3>
+<ul>
+  <li>主链接为官方一手（DeepSeek / Mistral）：<b>2</b></li>
+  <li>主链接为主流 / 权威媒体（新华网 / 美联社 / OPB / SCMP / The National / Fast Company / 凤凰网 / TradeArabia）：<b>8</b></li>
+  <li>主链接为区域 / 垂直媒体（DCD / W.Media / Africactu）：<b>3</b></li>
+  <li>可靠度分布：高 10 / 中高 2 / 中 1</li>
+</ul>
+
+<h3>完整来源清单</h3>
+<ol>
+  <li><a href="https://tech.ifeng.com/c/8yrJiaTx31y">凤凰网科技 — Kling 4.5 Preview 发布（12-14）</a></li>
+  <li><a href="https://news.qq.com/rain/a/20261215A04H5T00">腾讯新闻 / 全天候科技 — 可灵 4.5 价格（12-15）</a></li>
+  <li><a href="https://www.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html">新华网 — 火山引擎 Force 原动力大会（12-16）</a></li>
+  <li><a href="http://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeieyu8076739.shtml">澎湃新闻（新浪转载）— 梁汝波：视频生成 Token 占比 1.4%（12-16）</a></li>
+  <li><a href="https://api-docs.deepseek.com/news/news261214/">DeepSeek — V4.1 Flash 1214 发布（12-14）</a></li>
+  <li><a href="https://finance.sina.com.cn/roll/2026-12-21/doc-inkeweav7726970.shtml">每日经济新闻（新浪转载）— OpenRouter 周调用榜（12-21）</a></li>
+  <li><a href="https://scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources">SCMP — 英伟达暂停对华供应四款芯片（据报，12-15）</a></li>
+  <li><a href="https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/">Reuters via Stock Analysis — 英伟达暂停对华合规芯片（据报，12-15）</a></li>
+  <li><a href="https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/">OPB — 卢特尼克参议院听证五个要点（12-17）</a></li>
+  <li><a href="https://techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee">Tech Policy Press — 听证会文字记录（12-17）</a></li>
+  <li><a href="https://opb.org/article/2026/12/16/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-dollar1b-settlement">AP via OPB — Google 10 亿美元和解（12-16）</a></li>
+  <li><a href="https://www.aljazeera.com/economy/2026/12/17/google-agrees-to-1bn-settlement-over-ai-use-in-schools">Al Jazeera — Google 10 亿美元和解（12-16）</a></li>
+  <li><a href="https://fastcompany.com/91658001/openai-skydive-ai-model-release">Fast Company — OpenAI Skydive（12-14）</a></li>
+  <li><a href="https://www.thenationalnews.com/future/2026/12/18/ai-explained-will-openais-skydive-change-computing-forever/">The National — Skydive 解读（12-18）</a></li>
+  <li><a href="https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview">Mistral — Mistral 5 Nano / Flash 公开预览（12-17）</a></li>
+  <li><a href="https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/">SiliconANGLE — Mistral 5 Nano / Flash（12-17）</a></li>
+  <li><a href="https://datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding">DCD — Mistral 2.29 亿欧元国家担保贷款（12-17）</a></li>
+  <li><a href="https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing">TNW — Mistral Les Ulis 融资（12-15）</a></li>
+  <li><a href="https://w.media/anthropic-signs-15-year-lease-for-all-of-macquaries-ic3-superwest-data-centre/">W.Media — Anthropic 悉尼 15 年租约（12-15）</a></li>
+  <li><a href="https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie">TNW — Anthropic 悉尼租约（12-15）</a></li>
+  <li><a href="https://www.thenationalnews.com/future/technology/2026/12/14/omantel-and-brookfields-radiant-team-up-to-build-15bn-data-centre-in-salalah/">The National — Omantel 萨拉拉 AI 数据中心（12-14）</a></li>
+  <li><a href="https://enterpriseam.com/infrastructure/2026/12/16/omantel-leads-a-consortium-putting-more-than-usd-1-5-bn-into-a-150-mw-salalah-ai-data-center/">EnterpriseAM — Omantel 项目（援引路透，12-15）</a></li>
+  <li><a href="https://tradearabia.com/News/491530/Saudi-Energy-subsidiaries-sign-contracts-with-HUMAIN-to-power-AI-data-centres">TradeArabia — Humain 电力合同（12-20）</a></li>
+  <li><a href="https://datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure">DCD — Humain 电力基础设施（12-23）</a></li>
+  <li><a href="https://www.africactu.com/afrique/gabon-strategie-ia-2026-2030-loi-cadre/">Africactu — 加蓬 AI 战略 2026–2030（12-20）</a></li>
+  <li><a href="https://innovation-village.com/ai-africa-intelligence-december-17-23-2026-vol-35/">Innovation Village — 非洲 AI 周报 Vol.35</a></li>
+</ol>
+</div>
+
+<div class="foo">
+  免责声明：本报告基于 2026-12-14 ~ 12-20 公开信息整理，全部 URL 均为具体文章页或官方文件，未虚构。涉及具名机构与人物的负面信息均带归属表述并标注可靠度。推断均已注明依据与置信度。不构成任何投资建议。
+</div>
+
+</div>
+</body>
+</html>
